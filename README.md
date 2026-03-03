@@ -23,7 +23,6 @@ body{font-family:'DM Sans',sans-serif;background:var(--ow);color:var(--dk);min-h
 .uchip{display:flex;align-items:center;gap:5px;background:rgba(255,255,255,0.08);border-radius:18px;padding:4px 9px;font-size:11px;color:var(--gl);flex-shrink:0;}
 .uav{width:22px;height:22px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--bd);}
 .soBtn{background:none;border:none;color:rgba(232,212,168,0.35);cursor:pointer;font-size:13px;padding:0 0 0 2px;}
-/* LOGIN */
 .lscreen{display:flex;align-items:center;justify-content:center;min-height:calc(100vh - 56px);padding:32px 16px;}
 .lcard{background:white;border-radius:22px;padding:40px 34px;text-align:center;max-width:380px;width:100%;box-shadow:0 8px 48px rgba(107,31,31,0.12);border:1px solid var(--bp2);}
 .lmon{width:64px;height:64px;background:var(--b);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--gl);box-shadow:0 6px 20px rgba(107,31,31,0.3);}
@@ -34,10 +33,9 @@ body{font-family:'DM Sans',sans-serif;background:var(--ow);color:var(--dk);min-h
 .ldiv::before,.ldiv::after{content:'';flex:1;height:1px;background:var(--lg);}
 .gbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:11px 16px;background:white;border:2px solid var(--lg);border-radius:10px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;color:var(--dk);cursor:pointer;transition:all 0.2s;margin-bottom:10px;}
 .gbtn:hover{border-color:var(--bl);background:var(--bp);}
-.lbtn{width:100%;padding:11px;background:var(--b);color:white;border:none;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;cursor:pointer;transition:background 0.2s;}
+.lbtn{width:100%;padding:11px;background:var(--b);color:white;border:none;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;cursor:pointer;}
 .lbtn:hover{background:var(--bd);}
-/* MAIN */
-.mc{max-width:880px;margin:0 auto;padding:22px 12px;}
+.mc{max-width:880px;margin:0 auto;padding:20px 12px;}
 .screen{display:none;}.screen.active{display:block;}
 .stitle{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;color:var(--bd);}
 .ssub{font-size:12px;color:var(--gr);margin-top:3px;margin-bottom:18px;}
@@ -55,12 +53,6 @@ textarea{resize:vertical;min-height:60px;}
 .rtab{padding:5px 13px;border-radius:16px;border:2px solid var(--lg);background:white;font-size:11px;font-weight:500;color:var(--gr);cursor:pointer;transition:all 0.2s;}
 .rtab:hover{border-color:var(--bl);color:var(--b);}
 .rtab.active{border-color:var(--b);background:var(--b);color:white;}
-.hrow{display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;padding:9px 12px;background:var(--bp);border-radius:8px;border-left:4px solid var(--b);margin-bottom:5px;}
-.hlabel{font-size:12px;font-weight:500;color:var(--bd);}
-.hlabel small{display:block;font-size:10px;color:var(--gr);font-weight:400;margin-top:1px;}
-.hinput{display:flex;align-items:center;gap:4px;}
-.hinput span{font-size:11px;color:var(--b);font-weight:600;}
-.hinput input{width:105px;padding:6px 8px;font-weight:600;text-align:right;}
 .erow{display:flex;align-items:center;justify-content:space-between;padding:9px 13px;background:var(--ow);border-radius:8px;border:1.5px solid var(--lg);margin-bottom:5px;cursor:pointer;transition:all 0.2s;}
 .erow:hover{border-color:var(--bp2);background:var(--bp);}
 .elabel{font-size:12px;font-weight:500;color:var(--dk);}
@@ -97,19 +89,30 @@ textarea{resize:vertical;min-height:60px;}
 .clisub{font-size:10px;color:var(--gr);margin-top:1px;}
 .progbar{height:5px;background:var(--lg);border-radius:3px;overflow:hidden;flex:1;}
 .progfill{height:100%;background:var(--b);border-radius:3px;transition:width 0.3s;}
+/* FAIXAS EDITÁVEIS */
+.faixa-edit-row{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:8px 12px;background:var(--ow);border-radius:8px;border:1.5px solid var(--lg);margin-bottom:6px;transition:border-color 0.2s;}
+.faixa-edit-row:hover{border-color:var(--bp2);}
+.faixa-edit-row input[type="text"]{font-size:12px;background:white;}
+.faixa-val-wrap{display:flex;align-items:center;gap:4px;}
+.faixa-val-wrap span{font-size:11px;color:var(--b);font-weight:600;flex-shrink:0;}
+.faixa-val-wrap input{width:100px;padding:6px 8px;text-align:right;font-weight:600;font-size:13px;color:var(--b);}
+.faixa-del{background:none;border:none;color:var(--gr);cursor:pointer;font-size:16px;padding:0 3px;flex-shrink:0;}
+.faixa-del:hover{color:#C62828;}
+.regime-section{margin-bottom:20px;}
+.regime-section-title{font-size:13px;font-weight:600;color:var(--bd);margin-bottom:8px;padding:6px 12px;background:var(--bp);border-left:4px solid var(--b);border-radius:0 7px 7px 0;display:flex;justify-content:space-between;align-items:center;}
+.add-faixa-btn{background:none;border:1.5px dashed var(--bl);color:var(--bl);padding:5px 12px;border-radius:8px;font-size:11px;font-weight:500;cursor:pointer;width:100%;margin-top:4px;transition:all 0.2s;}
+.add-faixa-btn:hover{background:var(--bp);border-color:var(--b);color:var(--b);}
 /* HISTÓRICO */
-.hist-item{background:white;border-radius:11px;padding:14px 16px;margin-bottom:10px;border:1px solid var(--bp2);box-shadow:0 2px 8px rgba(107,31,31,0.04);display:flex;align-items:center;justify-content:space-between;gap:12px;transition:all 0.2s;}
-.hist-item:hover{border-color:var(--bl);box-shadow:0 4px 14px rgba(107,31,31,0.08);}
-.hist-info{flex:1;}
+.hist-item{background:white;border-radius:11px;padding:14px 16px;margin-bottom:10px;border:1px solid var(--bp2);box-shadow:0 2px 6px rgba(107,31,31,0.04);display:flex;align-items:center;justify-content:space-between;gap:12px;transition:all 0.2s;}
+.hist-item:hover{border-color:var(--bl);}
+.hist-info{flex:1;min-width:0;}
 .hist-cliente{font-size:14px;font-weight:600;color:var(--bd);}
 .hist-regime{font-size:11px;color:var(--gr);margin-top:2px;}
-.hist-meta{display:flex;gap:10px;margin-top:5px;flex-wrap:wrap;}
+.hist-meta{display:flex;gap:7px;margin-top:5px;flex-wrap:wrap;}
 .hist-badge{font-size:10px;padding:2px 8px;border-radius:10px;background:var(--bp);color:var(--b);font-weight:500;}
 .hist-total{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--b);text-align:right;white-space:nowrap;}
-.hist-date{font-size:10px;color:var(--gr);text-align:right;}
 .hist-actions{display:flex;gap:6px;flex-shrink:0;}
 .hist-empty{text-align:center;padding:40px 20px;color:var(--gr);}
-.hist-empty .icon{font-size:36px;margin-bottom:10px;}
 /* PREVIEW */
 #propPreview{background:white;border-radius:13px;padding:28px;border:1px solid var(--bp2);box-shadow:0 3px 16px rgba(107,31,31,0.07);}
 .ph{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:12px;border-bottom:3px solid var(--b);margin-bottom:16px;}
@@ -166,20 +169,20 @@ textarea{resize:vertical;min-height:60px;}
 .alert{padding:9px 13px;border-radius:8px;margin-bottom:11px;font-size:12px;display:none;}
 .alert.ok{background:var(--gbg);color:var(--green);border:1px solid #A5D6A7;display:block;}
 .alert.err{background:#FFEBEE;color:#C62828;border:1px solid #EF9A9A;display:block;}
-.dstatus{display:flex;align-items:center;gap:6px;padding:7px 11px;border-radius:8px;font-size:12px;margin-bottom:12px;cursor:pointer;}
+.dstatus{display:flex;align-items:center;gap:6px;padding:7px 11px;border-radius:8px;font-size:12px;margin-bottom:12px;}
 .dstatus.ok2{background:var(--gbg);color:var(--green);}
 .dstatus.warn{background:#FFF8E1;color:#E65100;}
 .dstatus.info{background:#E3F2FD;color:#1565C0;}
 .ddot{width:7px;height:7px;border-radius:50%;flex-shrink:0;}
 .ok2 .ddot{background:#4CAF50;}.warn .ddot{background:#FF9800;}.info .ddot{background:#2196F3;}
-.spin{display:inline-block;width:14px;height:14px;border:2px solid rgba(255,255,255,0.3);border-top-color:white;border-radius:50%;animation:spin 0.8s linear infinite;flex-shrink:0;}
+.spin{display:inline-block;width:13px;height:13px;border:2px solid rgba(255,255,255,0.3);border-top-color:currentColor;border-radius:50%;animation:spin 0.8s linear infinite;flex-shrink:0;}
 @keyframes spin{to{transform:rotate(360deg);}}
 @media(max-width:600px){
   .fg,.fg3{grid-template-columns:1fr;}
   .descrow{grid-template-columns:1fr;}
   .rgrid{grid-template-columns:1fr;}
-  .cgrid,.sigrow{grid-template-columns:1fr;}
-  .hsub{display:none;} .nbtn{padding:5px 6px;font-size:10px;}
+  .cgrid,.sigrow{grid-column:1fr;}
+  .hsub{display:none;}.nbtn{padding:5px 6px;font-size:10px;}
   #propPreview{padding:14px 10px;}
   .hist-item{flex-direction:column;align-items:flex-start;}
   .hist-actions{width:100%;}
@@ -190,7 +193,7 @@ textarea{resize:vertical;min-height:60px;}
 
 <header class="hdr">
   <div class="hbrand">
-    <div id="hLogoWrap"><div class="hmon" id="hMon">CK</div></div>
+    <div id="hLogoWrap"><div class="hmon">CK</div></div>
     <div><div class="htxt" id="hNome">CK Contabilidade</div><span class="hsub">Gerador de Propostas</span></div>
   </div>
   <nav class="hnav" id="mainNav" style="display:none">
@@ -201,8 +204,7 @@ textarea{resize:vertical;min-height:60px;}
     <button class="nbtn" onclick="showScreen('config',this)">⚙️ Config</button>
   </nav>
   <div id="uChip" style="display:none" class="uchip">
-    <div class="uav" id="uAv">CK</div>
-    <span id="uName">CK</span>
+    <div class="uav" id="uAv">CK</div><span id="uName">CK</span>
     <button class="soBtn" onclick="signOut()">×</button>
   </div>
 </header>
@@ -213,28 +215,25 @@ textarea{resize:vertical;min-height:60px;}
     <div id="lLogoWrap"><div class="lmon">CK</div></div>
     <h1 class="ltitle">Bem-vinda!</h1>
     <p class="lsub">Acesse o gerador de propostas da CK Contabilidade.</p>
-
     <button class="gbtn" id="gLoginBtn" onclick="googleLogin()">
       <svg width="17" height="17" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
       Entrar com Google
     </button>
-
     <div class="ldiv">ou</div>
-
     <div style="margin-bottom:10px;text-align:left">
       <label style="font-size:10px;font-weight:600;color:var(--b);text-transform:uppercase;letter-spacing:0.7px;display:block;margin-bottom:5px">Senha de acesso</label>
       <input type="password" id="loginPwd" placeholder="••••••" onkeydown="if(event.key==='Enter')pwdLogin()" style="width:100%;padding:11px 14px;border:1.5px solid var(--lg);border-radius:9px;font-family:'DM Sans',sans-serif;font-size:18px;text-align:center;letter-spacing:6px;outline:none;background:var(--ow)">
     </div>
     <div id="loginErr" style="display:none;color:#C62828;font-size:11px;margin-bottom:9px;background:#FFEBEE;padding:7px 11px;border-radius:7px;text-align:center">Senha incorreta 🔒</div>
     <button class="lbtn" onclick="pwdLogin()">Entrar com senha →</button>
-    <p style="font-size:10px;color:var(--gr);margin-top:11px;line-height:1.5">O login com Google sincroniza automaticamente as configurações e histórico entre as sócias.</p>
+    <p style="font-size:10px;color:var(--gr);margin-top:11px;line-height:1.5">O login com Google sincroniza config e histórico entre as sócias automaticamente.</p>
   </div>
 </div>
 
 <!-- APP -->
 <div id="appContent" style="display:none">
 
-<!-- ====== NOVA PROPOSTA ====== -->
+<!-- NOVA PROPOSTA -->
 <div id="screen-nova" class="screen active mc">
   <div class="stitle">Nova Proposta</div>
   <div class="ssub">Preencha os dados do cliente e gere a proposta</div>
@@ -250,8 +249,9 @@ textarea{resize:vertical;min-height:60px;}
       <div class="fgroup full"><label>E-mail</label><input type="email" id="cEmail" placeholder="email@empresa.com.br"></div>
     </div>
   </div>
+
   <div class="card">
-    <div class="ctitle">🏛️ Regime Tributário</div>
+    <div class="ctitle">🏛️ Regime Tributário e Honorários</div>
     <div class="rtabs">
       <button class="rtab active" data-regime="mei" onclick="selRegime(this)">MEI</button>
       <button class="rtab" data-regime="ss" onclick="selRegime(this)">Simples — Serviços</button>
@@ -259,6 +259,8 @@ textarea{resize:vertical;min-height:60px;}
       <button class="rtab" data-regime="lp" onclick="selRegime(this)">Lucro Presumido</button>
       <button class="rtab" data-regime="lr" onclick="selRegime(this)">Lucro Real</button>
     </div>
+
+    <!-- MEI -->
     <div id="meiWrap">
       <div style="background:var(--bp);border-radius:9px;padding:12px;border-left:4px solid var(--b)">
         <div class="fg">
@@ -267,19 +269,20 @@ textarea{resize:vertical;min-height:60px;}
         </div>
       </div>
     </div>
+
+    <!-- FAIXAS -->
     <div id="faixaWrap" style="display:none">
-      <div class="fgroup" style="margin-bottom:10px">
-        <label>Faixa de Faturamento Mensal</label>
-        <select id="faixaSel" onchange="onFaixaChange()"><option value="">— Selecione —</option></select>
-      </div>
-      <div id="editHonWrap" style="display:none">
-        <div style="background:var(--bp);border-radius:9px;padding:11px;border-left:4px solid var(--b)">
-          <div style="font-size:10px;font-weight:600;color:var(--b);text-transform:uppercase;letter-spacing:0.7px;margin-bottom:8px">✏️ Honorários editáveis para esta proposta</div>
+      <label style="font-size:10px;font-weight:600;color:var(--b);text-transform:uppercase;letter-spacing:0.7px;display:block;margin-bottom:8px">Selecione a faixa de faturamento</label>
+      <div id="faixaOpcoes"></div>
+      <div id="honorarioSelecionado" style="display:none;margin-top:10px">
+        <div style="background:var(--bp);border-radius:9px;padding:12px;border-left:4px solid var(--b)">
+          <div style="font-size:10px;font-weight:600;color:var(--b);text-transform:uppercase;letter-spacing:0.7px;margin-bottom:8px">✏️ Honorários desta proposta (editável)</div>
           <div class="fg3" id="editHonGrid"></div>
         </div>
       </div>
     </div>
   </div>
+
   <div class="card">
     <div class="ctitle">➕ Serviços Adicionais</div>
     <div class="erow" onclick="togExtra('folha')"><div class="elabel">Folha de Pagamento (RH)<small>Processamento mensal da folha</small></div><div class="tog" id="togFolha"></div></div>
@@ -304,7 +307,7 @@ textarea{resize:vertical;min-height:60px;}
         <div class="fgroup"><label>Desconto (R$)</label><input type="number" id="vAberturaDesc" placeholder="0,00" min="0" step="0.01" oninput="calcDesc('Abertura')"></div>
         <div class="fgroup"><label>Valor final</label><input type="text" id="vAberturaFinal" readonly style="background:#eee;font-weight:600;color:var(--b)"></div>
       </div>
-      <div style="font-size:10px;font-weight:600;color:var(--b);text-transform:uppercase;letter-spacing:0.7px;margin-bottom:6px">Taxas ao cliente</div>
+      <div style="font-size:10px;font-weight:600;color:var(--b);text-transform:uppercase;letter-spacing:0.7px;margin-bottom:5px">Taxas ao cliente</div>
       <div id="taxasAberturaList"></div>
       <button class="btn btn-s btn-sm" onclick="openModal('mChecklist');selCLTipo('abertura')" style="margin-top:7px">📋 Checklist documentos</button>
     </div>
@@ -315,7 +318,7 @@ textarea{resize:vertical;min-height:60px;}
         <div class="fgroup"><label>Desconto (R$)</label><input type="number" id="vEncDesc" placeholder="0,00" min="0" step="0.01" oninput="calcDesc('Enc')"></div>
         <div class="fgroup"><label>Valor final</label><input type="text" id="vEncFinal" readonly style="background:#eee;font-weight:600;color:var(--b)"></div>
       </div>
-      <button class="btn btn-s btn-sm" onclick="openModal('mChecklist');selCLTipo('encerramento')" style="margin-top:7px">📋 Checklist documentos</button>
+      <button class="btn btn-s btn-sm" onclick="openModal('mChecklist');selCLTipo('encerramento')" style="margin-top:7px">📋 Checklist</button>
     </div>
     <div class="erow" onclick="togExtra('alteracao')"><div class="elabel">Alteração Contratual<small>Taxa única</small></div><div class="tog" id="togAlteracao"></div></div>
     <div id="subAlteracao" style="display:none" class="esub">
@@ -324,22 +327,25 @@ textarea{resize:vertical;min-height:60px;}
         <div class="fgroup"><label>Desconto (R$)</label><input type="number" id="vAltDesc" placeholder="0,00" min="0" step="0.01" oninput="calcDesc('Alt')"></div>
         <div class="fgroup"><label>Valor final</label><input type="text" id="vAltFinal" readonly style="background:#eee;font-weight:600;color:var(--b)"></div>
       </div>
-      <button class="btn btn-s btn-sm" onclick="openModal('mChecklist');selCLTipo('alteracao')" style="margin-top:7px">📋 Checklist documentos</button>
+      <button class="btn btn-s btn-sm" onclick="openModal('mChecklist');selCLTipo('alteracao')" style="margin-top:7px">📋 Checklist</button>
     </div>
     <div class="tbox">
       <div><div class="tbox-lbl">Total Estimado</div><div style="font-size:10px;opacity:0.5;margin-top:1px">Honorários + adicionais</div></div>
       <div class="tbox-val" id="totalVal">R$ —</div>
     </div>
   </div>
+
   <div class="card">
     <div class="ctitle">📝 Observações</div>
     <div class="fgroup"><label>Observações (aparece na proposta)</label><textarea id="propObs" placeholder="Ex: Proposta válida por 30 dias."></textarea></div>
   </div>
+
   <div class="brow">
     <button class="btn btn-p" onclick="gerarProposta()">📄 Visualizar Proposta</button>
     <button class="btn btn-s" onclick="openModal('mSimulador')">🧮 Simular Impostos</button>
     <button class="btn btn-s" onclick="limpar()">🗑️ Limpar</button>
   </div>
+
   <div id="prevWrap" style="display:none;margin-top:22px">
     <div class="stitle" style="margin-bottom:4px">Proposta Gerada</div>
     <div class="ssub">Revise antes de baixar ou compartilhar</div>
@@ -350,24 +356,21 @@ textarea{resize:vertical;min-height:60px;}
         <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.14 1.544 5.876L.057 23.929l6.188-1.517A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.797 9.797 0 01-5.031-1.388l-.361-.214-3.741.917.956-3.645-.236-.374A9.795 9.795 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
         WhatsApp
       </button>
-      <button class="btn btn-p" onclick="salvarNoHistorico()">💾 Salvar no Histórico</button>
+      <button class="btn btn-p" onclick="salvarHistorico()">💾 Salvar no Histórico</button>
     </div>
   </div>
 </div>
 
-<!-- ====== HISTÓRICO ====== -->
+<!-- HISTÓRICO -->
 <div id="screen-historico" class="screen mc">
   <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:18px;flex-wrap:wrap;gap:10px">
-    <div><div class="stitle">Histórico de Propostas</div><div class="ssub" style="margin-bottom:0">Todas as propostas geradas</div></div>
-    <div style="display:flex;gap:7px;align-items:center">
-      <input type="text" id="histSearch" placeholder="🔍 Buscar cliente..." oninput="renderHistorico()" style="padding:7px 11px;font-size:12px;width:180px">
-      <button class="btn btn-s btn-sm" onclick="renderHistorico()">Atualizar</button>
-    </div>
+    <div><div class="stitle">Histórico de Propostas</div><div class="ssub" style="margin-bottom:0">Todas as propostas salvas</div></div>
+    <input type="text" id="histSearch" placeholder="🔍 Buscar cliente..." oninput="renderHistorico()" style="padding:7px 11px;font-size:12px;width:180px">
   </div>
   <div id="histList"></div>
 </div>
 
-<!-- ====== SIMULADOR ====== -->
+<!-- SIMULADOR -->
 <div id="screen-simulador" class="screen mc">
   <div class="stitle">Simulador de Impostos</div>
   <div class="ssub">Calcule o DAS estimado pelo Simples Nacional</div>
@@ -398,14 +401,14 @@ textarea{resize:vertical;min-height:60px;}
         <div class="ritem"><div class="ritem-lbl">Parcela a Deduzir</div><div class="ritem-val" id="sPD">—</div></div>
       </div>
       <div style="margin-top:10px;padding:9px;background:var(--ow);border-radius:7px;font-size:10px;color:var(--gr)">
-        <strong>Fórmula:</strong> (RBT12 × Alíq. Nominal − PD) ÷ RBT12 = Alíq. Efetiva × Fat. do Mês = DAS<br>
+        <strong>Fórmula:</strong> (RBT12 × Alíq. Nominal − PD) ÷ RBT12 = Alíq. Efetiva × Fat. Mês = DAS<br>
         <span style="color:#C62828">* Estimativa. Valores reais podem variar.</span>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ====== CHECKLIST ====== -->
+<!-- CHECKLIST -->
 <div id="screen-checklist" class="screen mc">
   <div class="stitle">Checklist de Documentos</div>
   <div class="ssub">Acompanhe os documentos necessários por serviço</div>
@@ -428,13 +431,11 @@ textarea{resize:vertical;min-height:60px;}
   </div>
 </div>
 
-<!-- ====== CONFIGURAÇÕES ====== -->
+<!-- CONFIGURAÇÕES -->
 <div id="screen-config" class="screen mc">
   <div class="stitle">Configurações</div>
-  <div class="ssub">Dados do escritório, logo e tabela de honorários</div>
-  <div id="dStatus" class="dstatus warn" onclick="if(useGoogleDrive)syncDrive()">
-    <div class="ddot"></div><span id="dStatusTxt">Carregando...</span>
-  </div>
+  <div class="ssub">Dados do escritório, faixas de honorários e taxas</div>
+  <div id="dStatus" class="dstatus warn"><div class="ddot"></div><span id="dStatusTxt">Carregando...</span></div>
   <div id="alertBox" class="alert"></div>
 
   <div class="card">
@@ -471,7 +472,7 @@ textarea{resize:vertical;min-height:60px;}
   </div>
 
   <div class="card">
-    <div class="ctitle">🔒 Senha de Acesso</div>
+    <div class="ctitle">🔒 Senha</div>
     <div class="fg">
       <div class="fgroup"><label>Senha atual</label><input type="password" id="pwdAtual" placeholder="••••••"></div>
       <div class="fgroup"><label>Nova senha</label><input type="password" id="pwdNova" placeholder="••••••"></div>
@@ -479,30 +480,80 @@ textarea{resize:vertical;min-height:60px;}
     <button class="btn btn-s btn-sm" onclick="changePwd()" style="margin-top:9px">Alterar senha</button>
   </div>
 
-  <div class="card"><div class="ctitle">👤 MEI</div>
-    <div class="hrow"><div class="hlabel">Honorário mensal MEI</div><div class="hinput"><span>R$</span><input type="number" id="cfg_mei" placeholder="0,00" min="0" step="0.01"></div></div>
+  <!-- FAIXAS EDITÁVEIS -->
+  <div class="card">
+    <div class="ctitle">💰 Faixas de Honorários por Regime
+      <span style="font-size:10px;color:var(--gr);font-family:'DM Sans',sans-serif;font-weight:400;margin-left:4px">— Nome e valor editáveis, adicione ou remova faixas</span>
+    </div>
+
+    <div class="regime-section">
+      <div class="regime-section-title">👤 MEI</div>
+      <div id="faixas-mei"></div>
+      <button class="add-faixa-btn" onclick="addFaixaRow('mei')">+ Nova faixa MEI</button>
+    </div>
+
+    <div class="regime-section">
+      <div class="regime-section-title">📊 Simples Nacional — Serviços</div>
+      <div id="faixas-ss"></div>
+      <button class="add-faixa-btn" onclick="addFaixaRow('ss')">+ Nova faixa</button>
+    </div>
+
+    <div class="regime-section">
+      <div class="regime-section-title">🛒 Simples Nacional — Comércio</div>
+      <div id="faixas-sc"></div>
+      <button class="add-faixa-btn" onclick="addFaixaRow('sc')">+ Nova faixa</button>
+    </div>
+
+    <div class="regime-section">
+      <div class="regime-section-title">📈 Lucro Presumido</div>
+      <div id="faixas-lp"></div>
+      <button class="add-faixa-btn" onclick="addFaixaRow('lp')">+ Nova faixa</button>
+    </div>
+
+    <div class="regime-section">
+      <div class="regime-section-title">📋 Lucro Real</div>
+      <div id="faixas-lr"></div>
+      <button class="add-faixa-btn" onclick="addFaixaRow('lr')">+ Nova faixa</button>
+    </div>
   </div>
-  <div class="card"><div class="ctitle">📊 Simples Nacional — Serviços</div><div id="hon-ss"></div></div>
-  <div class="card"><div class="ctitle">🛒 Simples Nacional — Comércio</div><div id="hon-sc"></div></div>
-  <div class="card"><div class="ctitle">📈 Lucro Presumido</div><div id="hon-lp"></div></div>
-  <div class="card"><div class="ctitle">📋 Lucro Real</div><div id="hon-lr"></div></div>
 
   <div class="card">
-    <div class="ctitle">➕ Valores Padrão</div>
-    <div class="hrow"><div class="hlabel">Folha — Base até 5 func.</div><div class="hinput"><span>R$</span><input type="number" id="cfg_fb" placeholder="0,00" min="0" step="0.01"></div></div>
-    <div class="hrow"><div class="hlabel">Folha — Por func. extra (>5)</div><div class="hinput"><span>R$</span><input type="number" id="cfg_fe" placeholder="0,00" min="0" step="0.01"></div></div>
-    <div class="hrow"><div class="hlabel">Pró-labore — Por sócio</div><div class="hinput"><span>R$</span><input type="number" id="cfg_pl" placeholder="0,00" min="0" step="0.01"></div></div>
-    <div class="hrow"><div class="hlabel">Abertura — Sem contrato mensal</div><div class="hinput"><span>R$</span><input type="number" id="cfg_absem" placeholder="0,00" min="0" step="0.01"></div></div>
-    <div class="hrow"><div class="hlabel">Abertura — Com contrato mensal</div><div class="hinput"><span>R$</span><input type="number" id="cfg_abcom" placeholder="0,00" min="0" step="0.01"></div></div>
-    <div class="hrow"><div class="hlabel">Encerramento de Empresa</div><div class="hinput"><span>R$</span><input type="number" id="cfg_enc" placeholder="0,00" min="0" step="0.01"></div></div>
-    <div class="hrow"><div class="hlabel">Alteração Contratual</div><div class="hinput"><span>R$</span><input type="number" id="cfg_alt" placeholder="0,00" min="0" step="0.01"></div></div>
+    <div class="ctitle">➕ Valores Padrão Adicionais</div>
+    <div style="display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;padding:9px 12px;background:var(--bp);border-radius:8px;border-left:4px solid var(--b);margin-bottom:5px">
+      <div style="font-size:12px;font-weight:500;color:var(--bd)">Folha — Base até 5 func.</div>
+      <div style="display:flex;align-items:center;gap:4px"><span style="font-size:11px;color:var(--b);font-weight:600">R$</span><input type="number" id="cfg_fb" placeholder="0,00" min="0" step="0.01" style="width:105px;padding:6px 8px;font-weight:600;text-align:right"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;padding:9px 12px;background:var(--bp);border-radius:8px;border-left:4px solid var(--b);margin-bottom:5px">
+      <div style="font-size:12px;font-weight:500;color:var(--bd)">Folha — Por func. extra (acima de 5)</div>
+      <div style="display:flex;align-items:center;gap:4px"><span style="font-size:11px;color:var(--b);font-weight:600">R$</span><input type="number" id="cfg_fe" placeholder="0,00" min="0" step="0.01" style="width:105px;padding:6px 8px;font-weight:600;text-align:right"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;padding:9px 12px;background:var(--bp);border-radius:8px;border-left:4px solid var(--b);margin-bottom:5px">
+      <div style="font-size:12px;font-weight:500;color:var(--bd)">Pró-labore — Por sócio</div>
+      <div style="display:flex;align-items:center;gap:4px"><span style="font-size:11px;color:var(--b);font-weight:600">R$</span><input type="number" id="cfg_pl" placeholder="0,00" min="0" step="0.01" style="width:105px;padding:6px 8px;font-weight:600;text-align:right"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;padding:9px 12px;background:var(--bp);border-radius:8px;border-left:4px solid var(--b);margin-bottom:5px">
+      <div style="font-size:12px;font-weight:500;color:var(--bd)">Abertura — Sem contrato mensal</div>
+      <div style="display:flex;align-items:center;gap:4px"><span style="font-size:11px;color:var(--b);font-weight:600">R$</span><input type="number" id="cfg_absem" placeholder="0,00" min="0" step="0.01" style="width:105px;padding:6px 8px;font-weight:600;text-align:right"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;padding:9px 12px;background:var(--bp);border-radius:8px;border-left:4px solid var(--b);margin-bottom:5px">
+      <div style="font-size:12px;font-weight:500;color:var(--bd)">Abertura — Com contrato mensal</div>
+      <div style="display:flex;align-items:center;gap:4px"><span style="font-size:11px;color:var(--b);font-weight:600">R$</span><input type="number" id="cfg_abcom" placeholder="0,00" min="0" step="0.01" style="width:105px;padding:6px 8px;font-weight:600;text-align:right"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;padding:9px 12px;background:var(--bp);border-radius:8px;border-left:4px solid var(--b);margin-bottom:5px">
+      <div style="font-size:12px;font-weight:500;color:var(--bd)">Encerramento de Empresa</div>
+      <div style="display:flex;align-items:center;gap:4px"><span style="font-size:11px;color:var(--b);font-weight:600">R$</span><input type="number" id="cfg_enc" placeholder="0,00" min="0" step="0.01" style="width:105px;padding:6px 8px;font-weight:600;text-align:right"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;padding:9px 12px;background:var(--bp);border-radius:8px;border-left:4px solid var(--b)">
+      <div style="font-size:12px;font-weight:500;color:var(--bd)">Alteração Contratual</div>
+      <div style="display:flex;align-items:center;gap:4px"><span style="font-size:11px;color:var(--b);font-weight:600">R$</span><input type="number" id="cfg_alt" placeholder="0,00" min="0" step="0.01" style="width:105px;padding:6px 8px;font-weight:600;text-align:right"></div>
+    </div>
   </div>
 
   <div class="card">
-    <div class="ctitle">🏛️ Taxas por Órgão</div>
-    <div style="font-size:11px;color:var(--gr);margin-bottom:9px">Taxas repassadas ao cliente — aparecem ao selecionar Abertura</div>
+    <div class="ctitle">🏛️ Taxas por Órgão (repassadas ao cliente)</div>
+    <div style="font-size:11px;color:var(--gr);margin-bottom:9px">Aparecem ao selecionar Abertura de Empresa</div>
     <div id="taxasGrid"></div>
-    <button class="btn btn-s btn-sm" onclick="addTaxaRow()" style="margin-top:7px">+ Adicionar taxa</button>
+    <button class="add-faixa-btn" onclick="addTaxaRow()" style="margin-top:7px">+ Adicionar taxa</button>
   </div>
 
   <div class="bsave">
@@ -510,7 +561,7 @@ textarea{resize:vertical;min-height:60px;}
     <button class="btn btn-p" onclick="saveConfig()">💾 Salvar Configurações</button>
   </div>
 </div>
-</div><!-- /appContent -->
+</div>
 
 <!-- MODALS -->
 <div class="moverlay" id="mChecklist">
@@ -534,60 +585,59 @@ textarea{resize:vertical;min-height:60px;}
   </div>
 </div>
 <div class="moverlay" id="mConfirmDel">
-  <div class="modal" style="max-width:360px;text-align:center">
+  <div class="modal" style="max-width:340px;text-align:center">
     <div class="mtitle" style="text-align:center">Confirmar exclusão</div>
-    <p style="font-size:13px;color:var(--gr);margin-bottom:16px">Tem certeza que deseja excluir esta proposta? Esta ação não pode ser desfeita.</p>
+    <p style="font-size:13px;color:var(--gr);margin-bottom:16px">Tem certeza? Esta ação não pode ser desfeita.</p>
     <div style="display:flex;gap:8px;justify-content:center">
-      <button class="btn btn-s" onclick="closeModal('mConfirmDel')">Cancelar</button>
-      <button class="btn btn-red" id="confirmDelBtn">Excluir</button>
+      <button class="btn btn-s btn-sm" onclick="closeModal('mConfirmDel')">Cancelar</button>
+      <button class="btn btn-red btn-sm" id="confirmDelBtn">Excluir</button>
     </div>
   </div>
 </div>
 
 <script>
-// ============================================================
-// DADOS FIXOS
-// ============================================================
+// ===== CONSTANTES =====
 const GOOGLE_CLIENT_ID='1044644613646-kpv1lrtdqqil2p28e8qfcb5ek27vkfma.apps.googleusercontent.com';
 const DRIVE_SCOPE='https://www.googleapis.com/auth/drive.appdata';
-const CFG_FILE='ck_config_v3.json';
-const HIST_FILE='ck_historico_v3.json';
+const CFG_FILE='ck_config_v4.json';
+const HIST_FILE='ck_historico_v4.json';
 
-const FAIXAS={
-  mei:[{l:'MEI — até R$ 81.000,00/ano',k:'mei_f1'}],
-  ss:[{l:'Até R$ 100.000,00/mês',k:'ss_f1'},{l:'R$ 100.001 a R$ 250.000/mês',k:'ss_f2'},{l:'R$ 250.001 a R$ 500.000/mês',k:'ss_f3'},{l:'R$ 500.001 a R$ 1.500.000/mês',k:'ss_f4'}],
-  sc:[{l:'Até R$ 100.000,00/mês',k:'sc_f1'},{l:'R$ 100.001 a R$ 250.000/mês',k:'sc_f2'},{l:'R$ 250.001 a R$ 500.000/mês',k:'sc_f3'},{l:'R$ 500.001 a R$ 1.500.000/mês',k:'sc_f4'}],
-  lp:[{l:'Até R$ 200.000,00/mês',k:'lp_f1'},{l:'R$ 200.001 a R$ 500.000/mês',k:'lp_f2'},{l:'R$ 500.001 a R$ 1.000.000/mês',k:'lp_f3'},{l:'Acima de R$ 1.000.000/mês',k:'lp_f4'}],
-  lr:[{l:'Até R$ 500.000,00/mês',k:'lr_f1'},{l:'R$ 500.001 a R$ 1.000.000/mês',k:'lr_f2'},{l:'R$ 1.000.001 a R$ 3.000.000/mês',k:'lr_f3'},{l:'Acima de R$ 3.000.000/mês',k:'lr_f4'}],
-};
 const RL={mei:'MEI',ss:'Simples — Serviços',sc:'Simples — Comércio',lp:'Lucro Presumido',lr:'Lucro Real'};
 const SVCS={
   mei:['Emissão de DAS-MEI mensal','Declaração Anual do MEI (DASN-SIMEI)','Orientação sobre obrigações do MEI','Suporte para emissão de notas fiscais'],
   ss:['Escrituração contábil completa (DRE, Balanço)','Apuração mensal do Simples Nacional (DAS)','Declarações obrigatórias (DEFIS, PGDAS-D)','Relatórios gerenciais mensais','Escrituração de notas fiscais de serviços','Orientação fiscal mensal'],
-  sc:['Escrituração contábil completa (DRE, Balanço)','Apuração mensal do Simples Nacional (DAS)','Declarações obrigatórias (DEFIS, PGDAS-D)','Escrituração de NF de compra e venda','Apuração de ICMS — Simples Nacional','Gestão do SPED Fiscal e EFD Contribuições'],
-  lp:['Escrituração contábil completa (SPED Contábil)','Apuração trimestral do IRPJ e CSLL','Apuração mensal de PIS, COFINS, ISS e ICMS','Entrega SPED Fiscal, EFD Contribuições e ECD','Elaboração e entrega da ECF (anual)','DCTF mensal e DCTFWeb'],
-  lr:['Escrituração contábil completa e detalhada (ECD)','Apuração do IRPJ e CSLL pelo Lucro Real','Controle de adições, exclusões e compensações','Elaboração do LALUR e LACS','Apuração de PIS/COFINS não-cumulativo','DCTF mensal, DCTFWeb e ECF'],
+  sc:['Escrituração contábil completa (DRE, Balanço)','Apuração mensal do Simples Nacional (DAS)','Declarações obrigatórias (DEFIS, PGDAS-D)','Escrituração de NF de compra e venda','Apuração de ICMS — Simples Nacional','Gestão do SPED Fiscal'],
+  lp:['Escrituração contábil completa (SPED Contábil)','Apuração trimestral do IRPJ e CSLL','Apuração mensal de PIS, COFINS, ISS e ICMS','SPED Fiscal, EFD Contribuições e ECD','ECF anual','DCTF mensal e DCTFWeb'],
+  lr:['Escrituração contábil completa (ECD)','Apuração IRPJ e CSLL pelo Lucro Real','Controle de adições, exclusões e compensações','LALUR e LACS','Apuração de PIS/COFINS não-cumulativo','DCTF mensal, DCTFWeb e ECF'],
 };
 const SIMTAB={
   1:{nome:'Comércio (revenda de mercadorias)',f:[{a:180000,al:4,pd:0},{a:360000,al:7.3,pd:5940},{a:720000,al:9.5,pd:13860},{a:1800000,al:10.7,pd:22500},{a:3600000,al:14.3,pd:87300},{a:4800000,al:19,pd:378000}]},
-  2:{nome:'Indústria (fabricação de produtos)',f:[{a:180000,al:4.5,pd:0},{a:360000,al:7.8,pd:5940},{a:720000,al:10,pd:13860},{a:1800000,al:11.2,pd:22500},{a:3600000,al:14.7,pd:85500},{a:4800000,al:30,pd:720000}]},
+  2:{nome:'Indústria',f:[{a:180000,al:4.5,pd:0},{a:360000,al:7.8,pd:5940},{a:720000,al:10,pd:13860},{a:1800000,al:11.2,pd:22500},{a:3600000,al:14.7,pd:85500},{a:4800000,al:30,pd:720000}]},
   3:{nome:'Instalação, reparos, academias, escritórios contábeis',f:[{a:180000,al:6,pd:0},{a:360000,al:11.2,pd:9360},{a:720000,al:13.5,pd:17640},{a:1800000,al:16,pd:35640},{a:3600000,al:21,pd:125640},{a:4800000,al:33,pd:648000}]},
   4:{nome:'Construção civil, limpeza, vigilância, advocacia',f:[{a:180000,al:4.5,pd:0},{a:360000,al:9,pd:8100},{a:720000,al:10.2,pd:12420},{a:1800000,al:14,pd:39780},{a:3600000,al:22,pd:183780},{a:4800000,al:33,pd:828000}]},
   5:{nome:'Auditoria, tecnologia, publicidade, medicina',f:[{a:180000,al:15.5,pd:0},{a:360000,al:18,pd:4500},{a:720000,al:19.5,pd:9900},{a:1800000,al:20.5,pd:17100},{a:3600000,al:23,pd:62100},{a:4800000,al:30.5,pd:540000}]},
 };
 const CHECKLISTS={
-  abertura:[{t:'RG e CPF de todos os sócios',s:'Documentos originais e cópias'},{t:'Comprovante de endereço dos sócios',s:'Últimos 3 meses'},{t:'Comprovante de endereço da empresa',s:'Local onde funcionará'},{t:'Título de eleitor ou quitação eleitoral',s:''},{t:'Certidão de casamento (se casado)',s:'Para verificar regime de bens'},{t:'Definição do capital social',s:'Valor por sócio'},{t:'Definição do objeto social',s:'Atividades exercidas'},{t:'Nome empresarial (razão social + fantasia)',s:''},{t:'Quotas de participação de cada sócio',s:''},{t:'Contrato de locação ou escritura',s:'Endereço comercial'},{t:'Alvará de funcionamento (se necessário)',s:'Conforme atividade'}],
-  encerramento:[{t:'Contrato Social atualizado',s:'Última versão registrada'},{t:'RG e CPF de todos os sócios',s:''},{t:'Cartão CNPJ atualizado',s:''},{t:'Certidão negativa federal',s:'Receita Federal'},{t:'Certidão negativa estadual',s:'SEFAZ'},{t:'Certidão negativa municipal',s:'Prefeitura'},{t:'Certidão negativa do FGTS',s:'Caixa Econômica Federal'},{t:'Última declaração entregue',s:'DEFIS, ECF etc.'},{t:'Balanço de encerramento',s:''},{t:'Rescisão de contratos trabalhistas',s:'Se houver funcionários'},{t:'Baixa de inscrição estadual',s:''},{t:'Baixa do alvará municipal',s:''}],
+  abertura:[{t:'RG e CPF de todos os sócios',s:'Documentos originais e cópias'},{t:'Comprovante de endereço dos sócios',s:'Últimos 3 meses'},{t:'Comprovante de endereço da empresa',s:'Local onde funcionará'},{t:'Título de eleitor ou quitação eleitoral',s:''},{t:'Certidão de casamento (se casado)',s:'Para verificar regime de bens'},{t:'Definição do capital social',s:'Valor por sócio'},{t:'Definição do objeto social',s:'Atividades exercidas'},{t:'Nome empresarial',s:'Razão social e nome fantasia'},{t:'Quotas de participação de cada sócio',s:''},{t:'Contrato de locação ou escritura',s:'Endereço comercial'},{t:'Alvará de funcionamento (se necessário)',s:'Conforme atividade'}],
+  encerramento:[{t:'Contrato Social atualizado',s:'Última versão registrada'},{t:'RG e CPF de todos os sócios',s:''},{t:'Cartão CNPJ atualizado',s:''},{t:'Certidão negativa federal',s:'Receita Federal'},{t:'Certidão negativa estadual',s:'SEFAZ'},{t:'Certidão negativa municipal',s:'Prefeitura'},{t:'Certidão negativa do FGTS',s:'CEF'},{t:'Última declaração entregue',s:'DEFIS, ECF etc.'},{t:'Balanço de encerramento',s:''},{t:'Rescisão de contratos trabalhistas',s:'Se houver funcionários'},{t:'Baixa de inscrição estadual',s:''},{t:'Baixa do alvará municipal',s:''}],
   alteracao:[{t:'Contrato Social vigente',s:'Última versão na Junta'},{t:'RG e CPF dos sócios envolvidos',s:''},{t:'Tipo de alteração definido',s:'Ex: endereço, entrada/saída de sócio'},{t:'Novo endereço (se alteração de sede)',s:'Contrato de locação'},{t:'Certidão do novo sócio (se entrada)',s:''},{t:'Comprovante de endereço do novo sócio',s:''},{t:'Novas quotas definidas',s:'Se cessão de quotas'},{t:'Procuração (se necessário)',s:'Reconhecida em cartório'}],
   mei:[{t:'RG e CPF do empresário',s:'Documentos originais'},{t:'Comprovante de endereço',s:'Residencial e do local de atividade'},{t:'Título de eleitor',s:''},{t:'Recibo do último IR (se contribuinte)',s:''},{t:'Atividade definida (CNAE)',s:'Serviço ou produto'},{t:'Endereço da sede do MEI',s:'Pode ser residencial'},{t:'Telefone e e-mail ativos',s:'Para notificações da Receita'}],
 };
 
-// ============================================================
-// STATE
-// ============================================================
+// FAIXAS PADRÃO (usadas na primeira vez)
+const FAIXAS_PADRAO={
+  mei:[{label:'MEI — até R$ 81.000,00/ano',valor:0}],
+  ss:[{label:'Até R$ 100.000,00/mês',valor:0},{label:'R$ 100.001 a R$ 250.000/mês',valor:0},{label:'R$ 250.001 a R$ 500.000/mês',valor:0},{label:'R$ 500.001 a R$ 1.500.000/mês',valor:0}],
+  sc:[{label:'Até R$ 100.000,00/mês',valor:0},{label:'R$ 100.001 a R$ 250.000/mês',valor:0},{label:'R$ 250.001 a R$ 500.000/mês',valor:0},{label:'R$ 500.001 a R$ 1.500.000/mês',valor:0}],
+  lp:[{label:'Até R$ 200.000,00/mês',valor:0},{label:'R$ 200.001 a R$ 500.000/mês',valor:0},{label:'R$ 500.001 a R$ 1.000.000/mês',valor:0},{label:'Acima de R$ 1.000.000/mês',valor:0}],
+  lr:[{label:'Até R$ 500.000,00/mês',valor:0},{label:'R$ 500.001 a R$ 1.000.000/mês',valor:0},{label:'R$ 1.000.001 a R$ 3.000.000/mês',valor:0},{label:'Acima de R$ 3.000.000/mês',valor:0}],
+};
+
+// ===== STATE =====
 let cfg={};
 let historico=[];
 let regime='mei';
+let faixaSelecionada=null;
 let extras={folha:false,prolabore:false,abertura:false,encerramento:false,alteracao:false};
 let curAnexo=1;
 let curCL='abertura';
@@ -597,12 +647,9 @@ let useGoogleDrive=false;
 let accessToken=null;
 let cfgFileId=null;
 let histFileId=null;
-let currentUser=null;
 
-// ============================================================
-// AUTH
-// ============================================================
-function getPwd(){try{const d=localStorage.getItem('ck_cfg');if(d){const c=JSON.parse(d);if(c.senha)return c.senha;}return '123456';}catch(e){return '123456';}}
+// ===== AUTH =====
+function getPwd(){try{const d=localStorage.getItem('ck_cfg4');if(d){const c=JSON.parse(d);if(c.senha)return c.senha;}return '123456';}catch(e){return '123456';}}
 
 function pwdLogin(){
   const p=document.getElementById('loginPwd').value;
@@ -613,47 +660,53 @@ function pwdLogin(){
 function googleLogin(){
   const btn=document.getElementById('gLoginBtn');
   btn.innerHTML='<div class="spin"></div> Conectando...';btn.disabled=true;
-  loadGoogleScripts().then(()=>{
+  loadGapi().then(()=>{
     const tc=google.accounts.oauth2.initTokenClient({
       client_id:GOOGLE_CLIENT_ID,scope:DRIVE_SCOPE,
       callback:async(resp)=>{
-        if(resp.error){btn.innerHTML='<svg width="17" height="17" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>Entrar com Google';btn.disabled=false;return;}
-        accessToken=resp.access_token;useGoogleDrive=true;gapi.client.setToken({access_token:accessToken});
-        try{const ui=await fetch('https://www.googleapis.com/oauth2/v3/userinfo',{headers:{Authorization:'Bearer '+accessToken}});const d=await ui.json();currentUser=d;enterApp(d.given_name||d.email,'google');}
-        catch(e){enterApp('Google','google');}
+        if(resp.error){resetGBtn();return;}
+        accessToken=resp.access_token;useGoogleDrive=true;
+        gapi.client.setToken({access_token:accessToken});
+        enterApp('Google','google');
         await syncDrive();
       }
     });
     tc.requestAccessToken({prompt:'consent'});
-  }).catch(()=>{btn.innerHTML='Entrar com Google';btn.disabled=false;alert('Erro ao carregar Google. Verifique sua conexão.');});
+  }).catch(()=>{resetGBtn();alert('Erro ao carregar Google. Use a senha por enquanto.');});
 }
-
-function loadGoogleScripts(){
+function resetGBtn(){
+  const btn=document.getElementById('gLoginBtn');btn.disabled=false;
+  btn.innerHTML='<svg width="17" height="17" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>Entrar com Google';
+}
+function loadGapi(){
   return new Promise((res,rej)=>{
     if(window.google&&window.gapi){res();return;}
-    const s1=document.createElement('script');s1.src='https://accounts.google.com/gsi/client';
+    let loaded=0;const check=()=>{loaded++;if(loaded===2)res();};
+    const s1=document.createElement('script');s1.src='https://accounts.google.com/gsi/client';s1.onload=check;s1.onerror=rej;
     const s2=document.createElement('script');s2.src='https://apis.google.com/js/api.js';
-    s2.onload=()=>gapi.load('client',async()=>{
-      await gapi.client.init({discoveryDocs:['https://www.googleapis.com/discovery/v1/apis/drive/v3/rest']});res();
-    });
-    s2.onerror=rej;s1.onerror=rej;
-    document.head.appendChild(s1);document.head.appendChild(s2);
+    s2.onload=()=>gapi.load('client',async()=>{await gapi.client.init({discoveryDocs:['https://www.googleapis.com/discovery/v1/apis/drive/v3/rest']});check();});
+    s2.onerror=rej;document.head.appendChild(s1);document.head.appendChild(s2);
   });
 }
-
 function signOut(){
   if(accessToken&&window.google)try{google.accounts.oauth2.revoke(accessToken);}catch(e){}
-  accessToken=null;useGoogleDrive=false;currentUser=null;cfgFileId=null;histFileId=null;
+  accessToken=null;useGoogleDrive=false;cfgFileId=null;histFileId=null;
   document.getElementById('loginScreen').style.display='flex';
   document.getElementById('appContent').style.display='none';
   document.getElementById('mainNav').style.display='none';
   document.getElementById('uChip').style.display='none';
   document.getElementById('loginPwd').value='';
-  const btn=document.getElementById('gLoginBtn');
-  btn.innerHTML='<svg width="17" height="17" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>Entrar com Google';
-  btn.disabled=false;
+  resetGBtn();
 }
-
+function changePwd(){
+  const a=document.getElementById('pwdAtual').value,n=document.getElementById('pwdNova').value;
+  if(!a||!n){showAlert('Preencha a senha atual e a nova.','err');return;}
+  if(a!==getPwd()){showAlert('Senha atual incorreta.','err');return;}
+  if(n.length<4){showAlert('Mínimo 4 caracteres.','err');return;}
+  cfg.senha=n;saveConfig();
+  document.getElementById('pwdAtual').value='';document.getElementById('pwdNova').value='';
+  showAlert('✓ Senha alterada!','ok');
+}
 function enterApp(name,method){
   document.getElementById('loginScreen').style.display='none';
   document.getElementById('appContent').style.display='block';
@@ -661,35 +714,22 @@ function enterApp(name,method){
   document.getElementById('uChip').style.display='flex';
   document.getElementById('uName').textContent=name.split(' ')[0];
   document.getElementById('uAv').textContent=name.charAt(0).toUpperCase();
-  buildHonInputs();updFaixas();buildTaxas();renderCL();buildSimModal();
-  if(method==='senha'){loadLocal();setDStatus('warn','Modo senha — dados locais (faça login com Google para sincronizar)');}
+  buildFaixasUI();buildTaxas();renderCL();buildSimModal();
+  if(method==='senha'){loadLocal();setDStatus('warn','Modo senha — dados locais');}
 }
 
-function changePwd(){
-  const a=document.getElementById('pwdAtual').value,n=document.getElementById('pwdNova').value;
-  if(!a||!n){showAlert('Preencha a senha atual e a nova.','err');return;}
-  if(a!==getPwd()){showAlert('Senha atual incorreta.','err');return;}
-  if(n.length<4){showAlert('Nova senha: mínimo 4 caracteres.','err');return;}
-  cfg.senha=n;saveConfig();
-  document.getElementById('pwdAtual').value='';document.getElementById('pwdNova').value='';
-  showAlert('✓ Senha alterada!','ok');
-}
-
-// ============================================================
-// GOOGLE DRIVE SYNC
-// ============================================================
+// ===== GOOGLE DRIVE =====
 async function syncDrive(){
   if(!accessToken)return;
-  setDStatus('info','🔄 Sincronizando com o Google Drive...');
+  setDStatus('info','🔄 Sincronizando...');
   try{
-    await syncFile(CFG_FILE,'cfg');
-    await syncFile(HIST_FILE,'hist');
-    populateCfg();renderHistorico();
-    setDStatus('ok2','✓ Google Drive sincronizado — '+new Date().toLocaleTimeString('pt-BR'));
+    await loadDriveFile(CFG_FILE,'cfg');
+    await loadDriveFile(HIST_FILE,'hist');
+    populateCfg();buildFaixasUI();renderHistorico();
+    setDStatus('ok2','✓ Sincronizado — '+new Date().toLocaleTimeString('pt-BR'));
   }catch(e){setDStatus('warn','Erro ao sincronizar. Usando dados locais.');loadLocal();}
 }
-
-async function syncFile(fname,type){
+async function loadDriveFile(fname,type){
   const res=await gapi.client.drive.files.list({spaces:'appDataFolder',fields:'files(id,name)',q:`name='${fname}'`});
   const files=res.result.files;
   if(files&&files.length>0){
@@ -701,74 +741,106 @@ async function syncFile(fname,type){
     else{historico=Array.isArray(data)?data:[];}
   }
 }
-
-async function saveToDrive(fname,data,fidVar){
+async function saveToDrive(fname,data,type){
   if(!accessToken)return;
   const json=JSON.stringify(data);
-  const fid=fidVar==='cfg'?cfgFileId:histFileId;
+  const fid=type==='cfg'?cfgFileId:histFileId;
   try{
     if(fid){
-      await fetch(`https://www.googleapis.com/upload/drive/v3/files/${fid}?uploadType=media`,{
-        method:'PATCH',headers:{'Authorization':'Bearer '+accessToken,'Content-Type':'application/json'},body:json
-      });
+      await fetch(`https://www.googleapis.com/upload/drive/v3/files/${fid}?uploadType=media`,{method:'PATCH',headers:{'Authorization':'Bearer '+accessToken,'Content-Type':'application/json'},body:json});
     }else{
-      const boundary='ck_boundary_'+Date.now();
+      const boundary='ck_'+Date.now();
       const meta={name:fname,parents:['appDataFolder']};
       const body=`--${boundary}\r\nContent-Type: application/json\r\n\r\n${JSON.stringify(meta)}\r\n--${boundary}\r\nContent-Type: application/json\r\n\r\n${json}\r\n--${boundary}--`;
-      const resp=await fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart',{
-        method:'POST',headers:{'Authorization':'Bearer '+accessToken,'Content-Type':`multipart/related; boundary="${boundary}"`},body
-      });
+      const resp=await fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart',{method:'POST',headers:{'Authorization':'Bearer '+accessToken,'Content-Type':`multipart/related; boundary="${boundary}"`},body});
       const d=await resp.json();
-      if(fidVar==='cfg')cfgFileId=d.id;else histFileId=d.id;
+      if(type==='cfg')cfgFileId=d.id;else histFileId=d.id;
     }
-  }catch(e){console.error('Drive save error',e);}
+  }catch(e){console.error(e);}
 }
 
-// ============================================================
-// CONFIG
-// ============================================================
-function buildHonInputs(){
-  ['ss','sc','lp','lr'].forEach(r=>{
-    const c=document.getElementById('hon-'+r);if(!c)return;c.innerHTML='';
-    FAIXAS[r].forEach(f=>{c.innerHTML+=`<div class="hrow"><div class="hlabel">${f.l}<small>Honorário mensal</small></div><div class="hinput"><span>R$</span><input type="number" id="val_${f.k}" placeholder="0,00" min="0" step="0.01"></div></div>`;});
+// ===== FAIXAS EDITÁVEIS =====
+function getFaixas(){return cfg.faixas||JSON.parse(JSON.stringify(FAIXAS_PADRAO));}
+
+function buildFaixasUI(){
+  const faixas=getFaixas();
+  ['mei','ss','sc','lp','lr'].forEach(r=>{
+    const container=document.getElementById('faixas-'+r);
+    if(!container)return;container.innerHTML='';
+    (faixas[r]||[]).forEach((f,i)=>renderFaixaRow(r,i,f.label,f.valor));
   });
 }
+
+function renderFaixaRow(regime2,idx,label,valor){
+  const container=document.getElementById('faixas-'+regime2);
+  const row=document.createElement('div');
+  row.className='faixa-edit-row';
+  row.dataset.regime=regime2;row.dataset.idx=idx;
+  row.innerHTML=`
+    <input type="text" class="faixa-label" value="${label||''}" placeholder="Ex: Até R$ 100.000,00/mês" style="font-size:12px">
+    <div class="faixa-val-wrap"><span>R$</span><input type="number" class="faixa-valor" value="${valor||''}" placeholder="0,00" min="0" step="0.01"></div>
+    <button class="faixa-del" onclick="delFaixaRow(this)">×</button>`;
+  container.appendChild(row);
+}
+
+function addFaixaRow(regime2){
+  const faixas=getFaixas();
+  if(!faixas[regime2])faixas[regime2]=[];
+  const idx=faixas[regime2].length;
+  faixas[regime2].push({label:'',valor:0});
+  renderFaixaRow(regime2,idx,'',0);
+}
+
+function delFaixaRow(btn){
+  btn.parentElement.remove();
+}
+
+function collectFaixas(){
+  const result={};
+  ['mei','ss','sc','lp','lr'].forEach(r=>{
+    result[r]=[];
+    document.querySelectorAll(`#faixas-${r} .faixa-edit-row`).forEach(row=>{
+      const label=row.querySelector('.faixa-label')?.value||'';
+      const valor=parseFloat(row.querySelector('.faixa-valor')?.value)||0;
+      if(label)result[r].push({label,valor});
+    });
+  });
+  return result;
+}
+
+// ===== CONFIG =====
 function collectCfg(){
   cfg.escritorio={nome:gv('cfgNome'),cnpj:gv('cfgCNPJ'),telefone:gv('cfgTel'),email:gv('cfgEmail'),site:gv('cfgSite'),cidade:gv('cfgCidade'),crc:gv('cfgCRC')};
-  cfg.h={};
-  Object.values(FAIXAS).flat().forEach(f=>{cfg.h[f.k]=parseFloat(document.getElementById('val_'+f.k)?.value)||0;});
-  cfg.h.mei=parseFloat(gv('cfg_mei'))||0;cfg.h.fb=parseFloat(gv('cfg_fb'))||0;cfg.h.fe=parseFloat(gv('cfg_fe'))||0;
-  cfg.h.pl=parseFloat(gv('cfg_pl'))||0;cfg.h.absem=parseFloat(gv('cfg_absem'))||0;cfg.h.abcom=parseFloat(gv('cfg_abcom'))||0;
-  cfg.h.enc=parseFloat(gv('cfg_enc'))||0;cfg.h.alt=parseFloat(gv('cfg_alt'))||0;
+  cfg.faixas=collectFaixas();
+  cfg.adicionais={fb:parseFloat(gv('cfg_fb'))||0,fe:parseFloat(gv('cfg_fe'))||0,pl:parseFloat(gv('cfg_pl'))||0,absem:parseFloat(gv('cfg_absem'))||0,abcom:parseFloat(gv('cfg_abcom'))||0,enc:parseFloat(gv('cfg_enc'))||0,alt:parseFloat(gv('cfg_alt'))||0};
   cfg.taxas=[];
   document.querySelectorAll('.taxaRow').forEach(row=>{const n=row.querySelector('.tn')?.value;const v2=parseFloat(row.querySelector('.tv')?.value)||0;if(n)cfg.taxas.push({n,v:v2});});
   if(logoURL)cfg.logo=logoURL;
   if(!cfg.senha)cfg.senha=getPwd();
 }
+
 function populateCfg(){
   const e=cfg.escritorio||{};
   sv('cfgNome',e.nome||'CK Contabilidade');sv('cfgCNPJ',e.cnpj);sv('cfgTel',e.telefone);sv('cfgEmail',e.email);sv('cfgSite',e.site);sv('cfgCidade',e.cidade||'Goiânia – GO');sv('cfgCRC',e.crc);
-  const h=cfg.h||{};
-  Object.values(FAIXAS).flat().forEach(f=>{const el=document.getElementById('val_'+f.k);if(el&&h[f.k])el.value=h[f.k];});
-  if(h.mei)sv('cfg_mei',h.mei);if(h.fb)sv('cfg_fb',h.fb);if(h.fe)sv('cfg_fe',h.fe);if(h.pl)sv('cfg_pl',h.pl);
-  if(h.absem)sv('cfg_absem',h.absem);if(h.abcom)sv('cfg_abcom',h.abcom);if(h.enc)sv('cfg_enc',h.enc);if(h.alt)sv('cfg_alt',h.alt);
+  const a=cfg.adicionais||{};
+  if(a.fb)sv('cfg_fb',a.fb);if(a.fe)sv('cfg_fe',a.fe);if(a.pl)sv('cfg_pl',a.pl);
+  if(a.absem)sv('cfg_absem',a.absem);if(a.abcom)sv('cfg_abcom',a.abcom);if(a.enc)sv('cfg_enc',a.enc);if(a.alt)sv('cfg_alt',a.alt);
   if(cfg.logo){logoURL=cfg.logo;showLogo(cfg.logo);}
-  updHeaderLogo();buildTaxas();
+  updHeaderLogo();buildTaxas();buildFaixasUI();
 }
+
 async function saveConfig(){
   collectCfg();
-  try{localStorage.setItem('ck_cfg',JSON.stringify(cfg));}catch(e){}
-  if(useGoogleDrive){
-    setDStatus('info','💾 Salvando no Google Drive...');
-    await saveToDrive(CFG_FILE,cfg,'cfg');
-    setDStatus('ok2','✓ Salvo no Google Drive — '+new Date().toLocaleTimeString('pt-BR'));
-  }
+  try{localStorage.setItem('ck_cfg4',JSON.stringify(cfg));}catch(e){}
+  if(useGoogleDrive){setDStatus('info','💾 Salvando...');await saveToDrive(CFG_FILE,cfg,'cfg');setDStatus('ok2','✓ Salvo no Drive — '+new Date().toLocaleTimeString('pt-BR'));}
   showAlert('✓ Configurações salvas!','ok');
+  // Atualizar faixas na proposta
+  updFaixas();
 }
 function loadLocal(){
-  try{const d=localStorage.getItem('ck_cfg');if(d){cfg=JSON.parse(d);if(cfg.logo)logoURL=cfg.logo;}else cfg={};}catch(e){cfg={};}
-  try{const d=localStorage.getItem('ck_hist');if(d)historico=JSON.parse(d);else historico=[];}catch(e){historico=[];}
-  populateCfg();renderHistorico();
+  try{const d=localStorage.getItem('ck_cfg4');if(d){cfg=JSON.parse(d);if(cfg.logo)logoURL=cfg.logo;}else cfg={};}catch(e){cfg={};}
+  try{const d=localStorage.getItem('ck_hist4');if(d)historico=JSON.parse(d);else historico=[];}catch(e){historico=[];}
+  populateCfg();renderHistorico();setDStatus('warn','Dados locais — faça login com Google para sincronizar');
 }
 function loadData(){useGoogleDrive?syncDrive():loadLocal();}
 
@@ -779,85 +851,106 @@ function buildTaxas(){
 }
 function addTaxaRow(){addTaxaRowData('',0);}
 function addTaxaRowData(n,v){
-  const g=document.getElementById('taxasGrid');
-  const d=document.createElement('div');d.className='taxaRow';
+  const g=document.getElementById('taxasGrid');const d=document.createElement('div');d.className='taxaRow';
   d.style.cssText='display:grid;grid-template-columns:1fr auto auto;gap:7px;align-items:center;padding:7px 10px;background:var(--ow);border-radius:7px;border:1px solid var(--bp2);margin-bottom:5px';
-  d.innerHTML=`<input type="text" class="tn" value="${n||''}" placeholder="Ex: Junta Comercial" style="padding:6px 9px;border:1.5px solid var(--lg);border-radius:7px;font-size:12px;outline:none">
-    <div style="display:flex;align-items:center;gap:3px"><span style="font-size:10px;color:var(--b);font-weight:600">R$</span><input type="number" class="tv" value="${v||''}" placeholder="0,00" min="0" step="0.01" style="width:82px;padding:6px 7px;border:1.5px solid var(--lg);border-radius:7px;font-size:12px;text-align:right;outline:none"></div>
-    <button onclick="this.parentElement.remove()" style="background:none;border:none;color:var(--gr);cursor:pointer;font-size:15px;padding:0 3px">×</button>`;
+  d.innerHTML=`<input type="text" class="tn" value="${n||''}" placeholder="Ex: Junta Comercial" style="padding:6px 9px;border:1.5px solid var(--lg);border-radius:7px;font-size:12px;outline:none"><div style="display:flex;align-items:center;gap:3px"><span style="font-size:10px;color:var(--b);font-weight:600">R$</span><input type="number" class="tv" value="${v||''}" placeholder="0,00" min="0" step="0.01" style="width:82px;padding:6px 7px;border:1.5px solid var(--lg);border-radius:7px;font-size:12px;text-align:right;outline:none"></div><button onclick="this.parentElement.remove()" style="background:none;border:none;color:var(--gr);cursor:pointer;font-size:15px;padding:0 3px">×</button>`;
   g.appendChild(d);
 }
 
-// ============================================================
-// LOGO
-// ============================================================
+// ===== LOGO =====
 function handleLogo(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=(ev)=>{logoURL=ev.target.result;showLogo(logoURL);cfg.logo=logoURL;updHeaderLogo();};r.readAsDataURL(f);}
 function showLogo(src){document.getElementById('logoPrev').src=src;document.getElementById('logoPrev').style.display='block';document.getElementById('uPH').style.display='none';document.getElementById('uArea').classList.add('has');document.getElementById('logoPrevH').src=src;document.getElementById('logoPrevH').style.display='block';document.getElementById('logoPrevMon').style.display='none';document.getElementById('rmLogoBtn').style.display='inline-flex';}
 function removeLogo(){logoURL=null;cfg.logo=null;document.getElementById('logoPrev').style.display='none';document.getElementById('uPH').style.display='block';document.getElementById('uArea').classList.remove('has');document.getElementById('logoPrevH').style.display='none';document.getElementById('logoPrevMon').style.display='block';document.getElementById('rmLogoBtn').style.display='none';updHeaderLogo();}
 function updHeaderLogo(){
   const nome=gv('cfgNome')||cfg.escritorio?.nome||'CK Contabilidade';
   document.getElementById('hNome').textContent=nome;
-  const initials=nome.split(' ').slice(0,2).map(w=>w[0]).join('').toUpperCase().substring(0,2);
+  const ini=nome.split(' ').slice(0,2).map(w=>w[0]).join('').toUpperCase().substring(0,2);
   if(logoURL){document.getElementById('hLogoWrap').innerHTML=`<img src="${logoURL}" class="hlogoimg">`;document.getElementById('lLogoWrap').innerHTML=`<img src="${logoURL}" class="llogoimg">`;}
-  else{document.getElementById('hLogoWrap').innerHTML=`<div class="hmon">${initials}</div>`;document.getElementById('lLogoWrap').innerHTML=`<div class="lmon">${initials}</div>`;}
+  else{document.getElementById('hLogoWrap').innerHTML=`<div class="hmon">${ini}</div>`;document.getElementById('lLogoWrap').innerHTML=`<div class="lmon">${ini}</div>`;}
 }
 
-// ============================================================
-// PROPOSTA
-// ============================================================
-function selRegime(btn){document.querySelectorAll('.rtab').forEach(b=>b.classList.remove('active'));btn.classList.add('active');regime=btn.dataset.regime;updFaixas();updTotal();}
+// ===== PROPOSTA =====
+function selRegime(btn){
+  document.querySelectorAll('.rtab').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+  regime=btn.dataset.regime;faixaSelecionada=null;updFaixas();updTotal();
+}
+
 function updFaixas(){
   const mw=document.getElementById('meiWrap'),fw=document.getElementById('faixaWrap');
-  if(regime==='mei'){mw.style.display='block';fw.style.display='none';const h=cfg.h||{};if(h.mei)sv('vMei',h.mei);}
-  else{mw.style.display='none';fw.style.display='block';
-    const sel=document.getElementById('faixaSel');sel.innerHTML='<option value="">— Selecione —</option>';
-    (FAIXAS[regime]||[]).forEach(f=>{sel.innerHTML+=`<option value="${f.k}">${f.l}</option>`;});
-    document.getElementById('editHonWrap').style.display='none';
+  if(regime==='mei'){
+    mw.style.display='block';fw.style.display='none';
+    const faixas=getFaixas();
+    const meiVal=faixas.mei?.[0]?.valor||0;
+    if(meiVal)sv('vMei',meiVal);
+  }else{
+    mw.style.display='none';fw.style.display='block';
+    const faixas=getFaixas();
+    const opcoes=document.getElementById('faixaOpcoes');opcoes.innerHTML='';
+    (faixas[regime]||[]).forEach((f,i)=>{
+      const btn=document.createElement('div');
+      btn.style.cssText='padding:9px 13px;background:var(--ow);border-radius:8px;border:1.5px solid var(--lg);margin-bottom:5px;cursor:pointer;transition:all 0.2s;display:flex;justify-content:space-between;align-items:center;';
+      btn.innerHTML=`<div style="font-size:12px;font-weight:500;color:var(--dk)">${f.label||'Faixa '+(i+1)}</div><div style="font-size:13px;font-weight:700;color:var(--b)">${f.valor>0?fmt(f.valor):'A definir'}</div>`;
+      btn.onclick=()=>selecionarFaixa(i,btn);
+      btn.dataset.idx=i;
+      opcoes.appendChild(btn);
+    });
+    document.getElementById('honorarioSelecionado').style.display='none';
   }
 }
-function onFaixaChange(){
-  const k=document.getElementById('faixaSel').value;const wrap=document.getElementById('editHonWrap'),grid=document.getElementById('editHonGrid');
-  if(!k){wrap.style.display='none';updTotal();return;}
-  const h=cfg.h||{};grid.innerHTML='';
-  [{id:'eContab',lbl:'Contabilidade',val:h[k]||0},{id:'eFB',lbl:'Base folha',val:h.fb||0},{id:'ePL',lbl:'Pró-labore/sócio',val:h.pl||0}].forEach(f=>{
-    grid.innerHTML+=`<div class="fgroup"><label>${f.lbl}</label><input type="number" id="${f.id}" value="${f.val||''}" placeholder="0,00" min="0" step="0.01" oninput="syncEdits()"></div>`;
+
+function selecionarFaixa(idx,clickedBtn){
+  faixaSelecionada=idx;
+  document.querySelectorAll('#faixaOpcoes > div').forEach(b=>{b.style.borderColor='var(--lg)';b.style.background='var(--ow)';});
+  clickedBtn.style.borderColor='var(--b)';clickedBtn.style.background='var(--bp)';
+  const faixas=getFaixas();
+  const f=faixas[regime]?.[idx];
+  const a=cfg.adicionais||{};
+  const grid=document.getElementById('editHonGrid');grid.innerHTML='';
+  [{id:'eContab',lbl:'Contabilidade',val:f?.valor||0},{id:'eFB',lbl:'Base folha',val:a.fb||0},{id:'ePL',lbl:'Pró-labore/sócio',val:a.pl||0}].forEach(item=>{
+    grid.innerHTML+=`<div class="fgroup"><label>${item.lbl}</label><input type="number" id="${item.id}" value="${item.val||''}" placeholder="0,00" min="0" step="0.01" oninput="syncEdits()"></div>`;
   });
-  wrap.style.display='block';syncEdits();updTotal();
+  document.getElementById('honorarioSelecionado').style.display='block';
+  syncEdits();updTotal();
 }
+
 function syncEdits(){sv('vFolhaBase',parseFloat(document.getElementById('eFB')?.value)||0);sv('vProlabore',parseFloat(document.getElementById('ePL')?.value)||0);updTotal();}
+
 function togExtra(t){
   extras[t]=!extras[t];
   const n=t.charAt(0).toUpperCase()+t.slice(1);
   document.getElementById('tog'+n).classList.toggle('on',extras[t]);
   document.getElementById('sub'+n).style.display=extras[t]?'block':'none';
   if(extras[t]){
-    const h=cfg.h||{};
-    if(t==='abertura'){sv('vAbertura',h.absem||'');calcDesc('Abertura');renderTaxasAbertura();}
-    if(t==='encerramento'){sv('vEnc',h.enc||'');calcDesc('Enc');}
-    if(t==='alteracao'){sv('vAlt',h.alt||'');calcDesc('Alt');}
-    if(t==='folha'){sv('vFolhaBase',h.fb||'');sv('vFolhaExtra',h.fe||'');}
-    if(t==='prolabore'){sv('vProlabore',h.pl||'');}
+    const a=cfg.adicionais||{};
+    if(t==='abertura'){sv('vAbertura',a.absem||'');calcDesc('Abertura');renderTaxasAbertura();}
+    if(t==='encerramento'){sv('vEnc',a.enc||'');calcDesc('Enc');}
+    if(t==='alteracao'){sv('vAlt',a.alt||'');calcDesc('Alt');}
+    if(t==='folha'){sv('vFolhaBase',a.fb||'');sv('vFolhaExtra',a.fe||'');}
+    if(t==='prolabore'){sv('vProlabore',a.pl||'');}
   }
   updTotal();
 }
+
 function renderTaxasAbertura(){
   const list=document.getElementById('taxasAberturaList');
   const taxas=(cfg.taxas||[]).filter(t=>t.v>0);
-  if(!taxas.length){list.innerHTML='<div style="font-size:10px;color:var(--gr)">Nenhuma taxa cadastrada em Configurações.</div>';return;}
+  if(!taxas.length){list.innerHTML='<div style="font-size:10px;color:var(--gr)">Nenhuma taxa configurada. Adicione em ⚙️ Config.</div>';return;}
   list.innerHTML=taxas.map(t=>`<div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--bp2);font-size:11px"><span>${t.n}</span><span style="font-weight:600;color:var(--b)">${fmt(t.v)}</span></div>`).join('');
 }
+
 function calcDesc(t){
   const orig=parseFloat(document.getElementById('v'+t)?.value)||0;
   const desc=parseFloat(document.getElementById('v'+t+'Desc')?.value)||0;
   const el=document.getElementById('v'+t+'Final');if(el)el.value=fmt(Math.max(0,orig-desc));
   updTotal();
 }
+
 function calcTotais(){
-  const h=cfg.h||{};let total=0;const lines=[];
-  if(regime==='mei'){const v2=parseFloat(gv('vMei'))||h.mei||0;if(v2>0){total+=v2;lines.push({d:'Honorário Mensal MEI',v:v2});}}
-  else{const k=document.getElementById('faixaSel').value;const cv=parseFloat(document.getElementById('eContab')?.value)||h[k]||0;if(k){total+=cv;lines.push({d:'Honorário Contábil',v:cv});}}
-  if(extras.folha){const nf=parseInt(gv('nFunc'))||0;const base=parseFloat(gv('vFolhaBase'))||h.fb||0;const ex=parseFloat(gv('vFolhaExtra'))||h.fe||0;const ev=ex*Math.max(0,nf-5);const tot=base+ev;total+=tot;lines.push({d:`Folha (${nf} func.)`,v:tot});}
-  if(extras.prolabore){const ns=parseInt(gv('nSocios'))||1;const pv=(parseFloat(gv('vProlabore'))||h.pl||0)*ns;total+=pv;lines.push({d:`Pró-labore (${ns} sócio${ns>1?'s':''})`,v:pv});}
+  const a=cfg.adicionais||{};let total=0;const lines=[];
+  if(regime==='mei'){const v2=parseFloat(gv('vMei'))||0;if(v2>0){total+=v2;lines.push({d:'Honorário Mensal MEI',v:v2});}}
+  else{const cv=parseFloat(document.getElementById('eContab')?.value)||0;if(faixaSelecionada!==null&&cv>=0){total+=cv;lines.push({d:'Honorário Contábil',v:cv});}}
+  if(extras.folha){const nf=parseInt(gv('nFunc'))||0;const base=parseFloat(gv('vFolhaBase'))||a.fb||0;const ex=parseFloat(gv('vFolhaExtra'))||a.fe||0;const tot=base+ex*Math.max(0,nf-5);total+=tot;lines.push({d:`Folha (${nf} func.)`,v:tot});}
+  if(extras.prolabore){const ns=parseInt(gv('nSocios'))||1;const pv=(parseFloat(gv('vProlabore'))||a.pl||0)*ns;total+=pv;lines.push({d:`Pró-labore (${ns} sócio${ns>1?'s':''})`,v:pv});}
   if(extras.abertura){const v2=Math.max(0,(parseFloat(gv('vAbertura'))||0)-(parseFloat(gv('vAberturaDesc'))||0));total+=v2;lines.push({d:'Abertura de Empresa',v:v2});}
   if(extras.encerramento){const v2=Math.max(0,(parseFloat(gv('vEnc'))||0)-(parseFloat(gv('vEncDesc'))||0));total+=v2;lines.push({d:'Encerramento de Empresa',v:v2});}
   if(extras.alteracao){const v2=Math.max(0,(parseFloat(gv('vAlt'))||0)-(parseFloat(gv('vAltDesc'))||0));total+=v2;lines.push({d:'Alteração Contratual',v:v2});}
@@ -865,15 +958,19 @@ function calcTotais(){
 }
 function updTotal(){const{total}=calcTotais();document.getElementById('totalVal').textContent=total>0?fmt(total):'R$ —';}
 
+function getFaixaLabel(){
+  if(regime==='mei')return getFaixas().mei?.[0]?.label||'MEI';
+  const f=getFaixas()[regime]?.[faixaSelecionada];return f?.label||'—';
+}
+
 function gerarProposta(){
-  if(regime!=='mei'&&!document.getElementById('faixaSel').value){alert('Selecione a faixa de faturamento.');return;}
+  if(regime!=='mei'&&faixaSelecionada===null){alert('Selecione uma faixa de faturamento.');return;}
   if(!gv('cNome')){alert('Informe o nome do cliente.');return;}
   const e=cfg.escritorio||{};const{total,lines}=calcTotais();
   const today=new Date().toLocaleDateString('pt-BR');
   const valid=new Date(Date.now()+30*24*60*60*1000).toLocaleDateString('pt-BR');
   const taxas=(cfg.taxas||[]).filter(t=>t.v>0&&extras.abertura);
-  const obs=gv('propObs');
-  const logoH=logoURL?`<img src="${logoURL}" class="plogoimg">`:'';
+  const obs=gv('propObs');const logoH=logoURL?`<img src="${logoURL}" class="plogoimg">`:'';
   const descontos=[];
   if(extras.abertura&&parseFloat(gv('vAberturaDesc'))>0)descontos.push({d:'↳ Desconto Abertura',v:-parseFloat(gv('vAberturaDesc'))});
   if(extras.encerramento&&parseFloat(gv('vEncDesc'))>0)descontos.push({d:'↳ Desconto Encerramento',v:-parseFloat(gv('vEncDesc'))});
@@ -883,7 +980,7 @@ function gerarProposta(){
 
   document.getElementById('propPreview').innerHTML=`
     <div class="ph"><div class="plw">${logoH}<div><div class="plogo">${e.nome||'CK Contabilidade'}</div><div class="plogosub">Assessoria Contábil</div></div></div><div class="pcontact">${[e.telefone,e.email,e.site,e.cidade].filter(Boolean).join('<br>')}</div></div>
-    <div class="pbanner"><h2>PROPOSTA COMERCIAL</h2><p>${RL[regime]}</p></div>
+    <div class="pbanner"><h2>PROPOSTA COMERCIAL</h2><p>${RL[regime]} · ${getFaixaLabel()}</p></div>
     <div class="psec"><div class="psectitle">Dados do Cliente</div><div class="cgrid">
       <div class="cfield"><strong>Razão Social</strong><span>${gv('cNome')||'—'}</span></div>
       <div class="cfield"><strong>CNPJ / CPF</strong><span>${gv('cCNPJ')||'—'}</span></div>
@@ -905,118 +1002,66 @@ function gerarProposta(){
   setTimeout(()=>document.getElementById('prevWrap').scrollIntoView({behavior:'smooth',block:'start'}),100);
 }
 
-// ============================================================
-// HISTÓRICO
-// ============================================================
-async function salvarNoHistorico(){
+// ===== HISTÓRICO =====
+async function salvarHistorico(){
   if(!gv('cNome')){alert('Gere uma proposta primeiro.');return;}
   const{total,lines}=calcTotais();
-  const entrada={
-    id:'prop_'+Date.now(),
-    data:new Date().toLocaleDateString('pt-BR'),
-    dataISO:new Date().toISOString(),
+  const entrada={id:'p'+Date.now(),data:new Date().toLocaleDateString('pt-BR'),dataISO:new Date().toISOString(),
     cliente:{nome:gv('cNome'),cnpj:gv('cCNPJ'),ramo:gv('cRamo'),cidade:gv('cCidade'),responsavel:gv('cResp'),telefone:gv('cTel'),email:gv('cEmail')},
-    regime,
-    faixaKey:document.getElementById('faixaSel')?.value||'',
+    regime,faixaIdx:faixaSelecionada,faixaLabel:getFaixaLabel(),
     extras:{...extras},
-    valores:{
-      nFunc:gv('nFunc'),nSocios:gv('nSocios'),
-      vFolhaBase:gv('vFolhaBase'),vFolhaExtra:gv('vFolhaExtra'),vProlabore:gv('vProlabore'),
-      vAbertura:gv('vAbertura'),vAberturaDesc:gv('vAberturaDesc'),
-      vEnc:gv('vEnc'),vEncDesc:gv('vEncDesc'),
-      vAlt:gv('vAlt'),vAltDesc:gv('vAltDesc'),
-      vMei:gv('vMei'),
-      eContab:document.getElementById('eContab')?.value||'',
-    },
-    obs:gv('propObs'),
-    total,lines,
-  };
+    valores:{nFunc:gv('nFunc'),nSocios:gv('nSocios'),vFolhaBase:gv('vFolhaBase'),vFolhaExtra:gv('vFolhaExtra'),vProlabore:gv('vProlabore'),vAbertura:gv('vAbertura'),vAberturaDesc:gv('vAberturaDesc'),vEnc:gv('vEnc'),vEncDesc:gv('vEncDesc'),vAlt:gv('vAlt'),vAltDesc:gv('vAltDesc'),vMei:gv('vMei'),eContab:document.getElementById('eContab')?.value||''},
+    obs:gv('propObs'),total,lines};
   historico.unshift(entrada);
-  try{localStorage.setItem('ck_hist',JSON.stringify(historico));}catch(e){}
-  if(useGoogleDrive){await saveToDrive(HIST_FILE,historico,'hist');}
-  showAlert('✓ Proposta salva no histórico!','ok');
-  renderHistorico();
+  try{localStorage.setItem('ck_hist4',JSON.stringify(historico));}catch(e){}
+  if(useGoogleDrive)await saveToDrive(HIST_FILE,historico,'hist');
+  showAlert('✓ Proposta salva no histórico!','ok');renderHistorico();
 }
 
 function renderHistorico(){
-  const container=document.getElementById('histList');
+  const container=document.getElementById('histList');if(!container)return;
   const busca=(document.getElementById('histSearch')?.value||'').toLowerCase();
   const filtrado=historico.filter(p=>!busca||p.cliente.nome.toLowerCase().includes(busca));
-  if(!filtrado.length){
-    container.innerHTML=`<div class="hist-empty"><div class="icon">📋</div><div style="font-size:14px;font-weight:600;color:var(--bd);margin-bottom:6px">${busca?'Nenhum resultado':'Nenhuma proposta salva'}</div><div style="font-size:12px">${busca?'Tente outro nome':'Gere uma proposta e clique em "Salvar no Histórico"'}</div></div>`;
-    return;
-  }
-  container.innerHTML=filtrado.map(p=>`
-    <div class="hist-item">
-      <div class="hist-info">
-        <div class="hist-cliente">${p.cliente.nome}</div>
-        <div class="hist-regime">${RL[p.regime]||p.regime} · ${p.cliente.cidade||'—'}</div>
-        <div class="hist-meta">
-          <span class="hist-badge">📅 ${p.data}</span>
-          ${p.cliente.cnpj?`<span class="hist-badge">${p.cliente.cnpj}</span>`:''}
-          ${p.extras.abertura?'<span class="hist-badge">Abertura</span>':''}
-          ${p.extras.encerramento?'<span class="hist-badge">Encerramento</span>':''}
-          ${p.extras.alteracao?'<span class="hist-badge">Alteração</span>':''}
-        </div>
-      </div>
-      <div style="text-align:right">
-        <div class="hist-total">${fmt(p.total)}</div>
-        <div class="hist-date">${p.lines?.length||0} serviço(s)</div>
-      </div>
-      <div class="hist-actions">
-        <button class="btn btn-p btn-sm" onclick="reabrirProposta('${p.id}')">✏️ Abrir</button>
-        <button class="btn btn-red btn-sm" onclick="confirmarDeletar('${p.id}')">🗑️</button>
-      </div>
-    </div>`).join('');
+  if(!filtrado.length){container.innerHTML=`<div class="hist-empty"><div style="font-size:36px;margin-bottom:10px">📋</div><div style="font-size:14px;font-weight:600;color:var(--bd);margin-bottom:6px">${busca?'Nenhum resultado':'Nenhuma proposta salva'}</div><div style="font-size:12px">${busca?'Tente outro nome':'Gere uma proposta e clique em "Salvar no Histórico"'}</div></div>`;return;}
+  container.innerHTML=filtrado.map(p=>`<div class="hist-item">
+    <div class="hist-info">
+      <div class="hist-cliente">${p.cliente.nome}</div>
+      <div class="hist-regime">${RL[p.regime]||p.regime} · ${p.faixaLabel||''}</div>
+      <div class="hist-meta"><span class="hist-badge">📅 ${p.data}</span>${p.cliente.cidade?`<span class="hist-badge">${p.cliente.cidade}</span>`:''}${p.extras.abertura?'<span class="hist-badge">Abertura</span>':''}${p.extras.encerramento?'<span class="hist-badge">Encerramento</span>':''}${p.extras.alteracao?'<span class="hist-badge">Alteração</span>':''}</div>
+    </div>
+    <div style="text-align:right;flex-shrink:0"><div class="hist-total">${fmt(p.total)}</div><div style="font-size:10px;color:var(--gr)">${p.lines?.length||0} serviço(s)</div></div>
+    <div class="hist-actions">
+      <button class="btn btn-p btn-sm" onclick="reabrirProposta('${p.id}')">✏️ Abrir</button>
+      <button class="btn btn-red btn-sm" onclick="confirmarDel('${p.id}')">🗑️</button>
+    </div>
+  </div>`).join('');
 }
 
 function reabrirProposta(id){
   const p=historico.find(x=>x.id===id);if(!p)return;
-  // Preenche os campos
-  sv('cNome',p.cliente.nome);sv('cCNPJ',p.cliente.cnpj);sv('cRamo',p.cliente.ramo);
-  sv('cCidade',p.cliente.cidade);sv('cResp',p.cliente.responsavel);sv('cTel',p.cliente.telefone);sv('cEmail',p.cliente.email);
-  sv('propObs',p.obs);
-  // Regime
+  sv('cNome',p.cliente.nome);sv('cCNPJ',p.cliente.cnpj);sv('cRamo',p.cliente.ramo);sv('cCidade',p.cliente.cidade);sv('cResp',p.cliente.responsavel);sv('cTel',p.cliente.telefone);sv('cEmail',p.cliente.email);sv('propObs',p.obs);
   regime=p.regime;
-  document.querySelectorAll('.rtab').forEach(b=>{b.classList.toggle('active',b.dataset.regime===regime);});
+  document.querySelectorAll('.rtab').forEach(b=>b.classList.toggle('active',b.dataset.regime===regime));
   updFaixas();
-  if(regime!=='mei'&&p.faixaKey){document.getElementById('faixaSel').value=p.faixaKey;onFaixaChange();}
-  // Valores editáveis
-  const v2=p.valores||{};
-  if(document.getElementById('eContab'))document.getElementById('eContab').value=v2.eContab||'';
-  sv('vMei',v2.vMei);
-  // Extras
+  if(regime!=='mei'&&p.faixaIdx!==null){
+    setTimeout(()=>{const btns=document.querySelectorAll('#faixaOpcoes > div');if(btns[p.faixaIdx])btns[p.faixaIdx].click();},100);
+  }
+  const v2=p.valores||{};sv('vMei',v2.vMei);
   Object.keys(extras).forEach(t=>{extras[t]=p.extras[t]||false;});
-  ['Folha','Prolabore','Abertura','Encerramento','Alteracao'].forEach(t=>{
-    const k=t.toLowerCase();
-    document.getElementById('tog'+t).classList.toggle('on',extras[k]);
-    document.getElementById('sub'+t).style.display=extras[k]?'block':'none';
-  });
-  sv('nFunc',v2.nFunc);sv('nSocios',v2.nSocios);sv('vFolhaBase',v2.vFolhaBase);sv('vFolhaExtra',v2.vFolhaExtra);
-  sv('vProlabore',v2.vProlabore);sv('vAbertura',v2.vAbertura);sv('vAberturaDesc',v2.vAberturaDesc);
-  sv('vEnc',v2.vEnc);sv('vEncDesc',v2.vEncDesc);sv('vAlt',v2.vAlt);sv('vAltDesc',v2.vAltDesc);
+  ['Folha','Prolabore','Abertura','Encerramento','Alteracao'].forEach(t=>{const k=t.toLowerCase();document.getElementById('tog'+t).classList.toggle('on',extras[k]);document.getElementById('sub'+t).style.display=extras[k]?'block':'none';});
+  sv('nFunc',v2.nFunc);sv('nSocios',v2.nSocios);sv('vFolhaBase',v2.vFolhaBase);sv('vFolhaExtra',v2.vFolhaExtra);sv('vProlabore',v2.vProlabore);
+  sv('vAbertura',v2.vAbertura);sv('vAberturaDesc',v2.vAberturaDesc);sv('vEnc',v2.vEnc);sv('vEncDesc',v2.vEncDesc);sv('vAlt',v2.vAlt);sv('vAltDesc',v2.vAltDesc);
   calcDesc('Abertura');calcDesc('Enc');calcDesc('Alt');
   if(extras.abertura)renderTaxasAbertura();
   updTotal();
   showScreen('nova',document.querySelector('.nbtn'));
-  setTimeout(()=>{gerarProposta();},300);
+  setTimeout(()=>gerarProposta(),400);
 }
 
-function confirmarDeletar(id){
-  document.getElementById('confirmDelBtn').onclick=()=>{deletarProposta(id);closeModal('mConfirmDel');};
-  openModal('mConfirmDel');
-}
-async function deletarProposta(id){
-  historico=historico.filter(x=>x.id!==id);
-  try{localStorage.setItem('ck_hist',JSON.stringify(historico));}catch(e){}
-  if(useGoogleDrive){await saveToDrive(HIST_FILE,historico,'hist');}
-  renderHistorico();
-  showAlert('✓ Proposta excluída.','ok');
-}
+function confirmarDel(id){document.getElementById('confirmDelBtn').onclick=()=>{deletar(id);closeModal('mConfirmDel');};openModal('mConfirmDel');}
+async function deletar(id){historico=historico.filter(x=>x.id!==id);try{localStorage.setItem('ck_hist4',JSON.stringify(historico));}catch(e){}if(useGoogleDrive)await saveToDrive(HIST_FILE,historico,'hist');renderHistorico();}
 
-// ============================================================
-// PDF
-// ============================================================
+// ===== PDF =====
 function downloadPDF(){
   const{jsPDF}=window.jspdf;const doc=new jsPDF({orientation:'portrait',unit:'mm',format:'a4'});
   const e=cfg.escritorio||{};const{total,lines}=calcTotais();
@@ -1026,23 +1071,21 @@ function downloadPDF(){
   const ln=(x1,y1,x2,y2,c,lw=0.3)=>{doc.setDrawColor(...c);doc.setLineWidth(lw);doc.line(x1,y1,x2,y2);};
   const txt=(t,x,yr,sz,c,align='left',bold=false)=>{doc.setFontSize(sz);doc.setTextColor(...c);doc.setFont('helvetica',bold?'bold':'normal');doc.text(String(t||''),x,yr,{align});};
   rect(M,y-3,CW,20,BRP);rect(M,y-3,3,20,BR);
-  let txOff=M+6;
-  if(logoURL){try{doc.addImage(logoURL,'PNG',M+5,y-1,26,13);txOff=M+34;}catch(er){}}
+  let txOff=M+6;if(logoURL){try{doc.addImage(logoURL,'PNG',M+5,y-1,26,13);txOff=M+34;}catch(er){}}
   txt(e.nome||'CK Contabilidade',txOff,y+5,13,BR,'left',true);txt('ASSESSORIA CONTÁBIL',txOff,y+10,7,GR);
-  txt([e.telefone,e.email,e.cidade].filter(Boolean).join('  |  '),M+CW,y+5,7,GR,'right');
-  if(e.site)txt(e.site,M+CW,y+10,7,GR,'right');
+  txt([e.telefone,e.email,e.cidade].filter(Boolean).join('  |  '),M+CW,y+5,7,GR,'right');if(e.site)txt(e.site,M+CW,y+10,7,GR,'right');
   y+=24;ln(M,y,M+CW,y,BR,0.7);y+=5;
-  rect(M,y,CW,13,BR);txt('PROPOSTA COMERCIAL',M+CW/2,y+5.5,12,WH,'center',true);txt(RL[regime],M+CW/2,y+10,7,[232,212,168],'center');y+=17;
+  rect(M,y,CW,13,BR);txt('PROPOSTA COMERCIAL',M+CW/2,y+5.5,12,WH,'center',true);txt(RL[regime]+' · '+getFaixaLabel(),M+CW/2,y+10,7,[232,212,168],'center');y+=17;
   const sec=(t)=>{rect(M,y,CW,7,BRP);rect(M,y,3,7,BR);txt(t.toUpperCase(),M+6,y+5,7,BR,'left',true);y+=11;};
   sec('Dados do Cliente');
   const flds=[['Razão Social',gv('cNome')],['CNPJ/CPF',gv('cCNPJ')],['Ramo',gv('cRamo')],['Cidade',gv('cCidade')],['Responsável',gv('cResp')],['Data',new Date().toLocaleDateString('pt-BR')]];
-  for(let i=0;i<flds.length;i+=2){const[l1,v1]=flds[i];const p=flds[i+1];txt(l1+':',M,y+4,7,BR,'left',true);txt(v1||'—',M+22,y+4,7,DK);if(p){txt(p[0]+':',M+CW/2,y+4,7,BR,'left',true);txt(p[1]||'—',M+CW/2+22,y+4,7,DK);}y+=7;}
+  for(let i=0;i<flds.length;i+=2){const[l1,v1]=flds[i];const pp=flds[i+1];txt(l1+':',M,y+4,7,BR,'left',true);txt(v1||'—',M+22,y+4,7,DK);if(pp){txt(pp[0]+':',M+CW/2,y+4,7,BR,'left',true);txt(pp[1]||'—',M+CW/2+22,y+4,7,DK);}y+=7;}
   y+=3;sec('Serviços Incluídos');
   const svcs2=[...SVCS[regime]||[]];if(extras.folha)svcs2.push(`Folha (${gv('nFunc')||0} func.)`);if(extras.prolabore)svcs2.push(`Pró-labore (${gv('nSocios')||2} sócios)`);if(extras.abertura)svcs2.push('Abertura de Empresa');if(extras.encerramento)svcs2.push('Encerramento de Empresa');if(extras.alteracao)svcs2.push('Alteração Contratual');
   svcs2.forEach(s=>{doc.setFillColor(...BR);doc.circle(M+2,y+2.5,0.7,'F');txt(s,M+6,y+4,7,DK);y+=6;});y+=3;
   sec('Honorários');const TH=7;
   rect(M,y,CW,TH,BR);txt('Descrição',M+3,y+5,7,WH,'left',true);txt('Valor',M+CW-3,y+5,7,WH,'right',true);y+=TH;
-  lines.forEach((r,i)=>{if(i%2===0)rect(M,y,CW,TH,[248,245,245]);ln(M,y,M+CW,y,[210,190,190]);txt(r.d,M+3,y+5,7,DK);txt(fmt(r.v),M+CW-3,y+5,7,DK,'right');y+=TH;});
+  lines.forEach((r2,i)=>{if(i%2===0)rect(M,y,CW,TH,[248,245,245]);ln(M,y,M+CW,y,[210,190,190]);txt(r2.d,M+3,y+5,7,DK);txt(fmt(r2.v),M+CW-3,y+5,7,DK,'right');y+=TH;});
   rect(M,y,CW,TH+1,BRPP);ln(M,y,M+CW,y,BR,0.5);txt('TOTAL',M+3,y+5.5,8,BR,'left',true);txt(fmt(total),M+CW-3,y+5.5,9,BR,'right',true);y+=TH+5;
   const obs=gv('propObs');if(obs){sec('Observações');doc.splitTextToSize(obs,CW-8).forEach(l=>{txt(l,M+3,y+4,7,DK);y+=5.5;});y+=3;}
   sec('Condições Gerais');['Fidelidade mínima: 12 meses','Reajuste anual INPC/IPCA','Vencimento: dia 10','PIX, boleto ou débito automático'].forEach(c=>{doc.setFillColor(...BR);doc.circle(M+2,y+2.5,0.7,'F');txt(c,M+6,y+4,7,DK);y+=6;});y+=7;
@@ -1051,18 +1094,14 @@ function downloadPDF(){
   doc.save(`Proposta_CK_${(gv('cNome')||'Cliente').replace(/\s+/g,'_')}.pdf`);
 }
 
-// ============================================================
-// WHATSAPP
-// ============================================================
+// ===== WHATSAPP =====
 function shareWA(){
   const e=cfg.escritorio||{};const{total}=calcTotais();const nome=gv('cNome')||'Cliente';
-  const msg=`Olá, ${nome.split(' ')[0]}! 👋\n\nSegue nossa proposta:\n\n🏛️ *Regime:* ${RL[regime]}\n📋 *Serviços:*\n${(SVCS[regime]||[]).slice(0,3).map(s=>`• ${s}`).join('\n')}\n\n💰 *Total: ${fmt(total)}*\n\n📅 Válida por 30 dias.\n\n_${e.nome||'CK Contabilidade'}_\n${[e.telefone,e.email].filter(Boolean).join(' | ')}`;
+  const msg=`Olá, ${nome.split(' ')[0]}! 👋\n\nSegue nossa proposta:\n\n🏛️ *Regime:* ${RL[regime]}\n📊 *Faixa:* ${getFaixaLabel()}\n📋 *Serviços:*\n${(SVCS[regime]||[]).slice(0,3).map(s=>`• ${s}`).join('\n')}\n\n💰 *Total: ${fmt(total)}*\n\n📅 Válida por 30 dias.\n\n_${e.nome||'CK Contabilidade'}_\n${[e.telefone,e.email].filter(Boolean).join(' | ')}`;
   window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank');
 }
 
-// ============================================================
-// SIMULADOR
-// ============================================================
+// ===== SIMULADOR =====
 function selAnexo(btn){document.querySelectorAll('#atabs .atab').forEach(b=>b.classList.remove('active'));btn.classList.add('active');curAnexo=parseInt(btn.dataset.a);updAnexoInfo();calcSim();}
 function updAnexoInfo(){const el=document.getElementById('anexoInfo');if(el&&SIMTAB[curAnexo])el.textContent='Atividades: '+SIMTAB[curAnexo].nome;}
 function calcSim(){
@@ -1087,12 +1126,10 @@ function calcSimModal(){
   const fat12=parseFloat(document.getElementById('mSim12')?.value)||0;const fatMes=parseFloat(document.getElementById('mSimMes')?.value)||0;
   const el=document.getElementById('mSimRes');if(!el)return;if(!fat12||!fatMes){el.innerHTML='';return;}
   const r=getDAS(fat12,fatMes,curAnexo);if(!r)return;
-  el.innerHTML=`<div style="background:var(--b);color:white;border-radius:11px;padding:16px;text-align:center;margin-top:11px"><div style="font-size:11px;opacity:0.75;margin-bottom:4px">DAS estimado do mês</div><div style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:600">${fmt(r.das)}</div><div style="font-size:11px;opacity:0.8;margin-top:3px">Alíquota efetiva: ${r.ef.toFixed(2)}% · Faixa ${r.fi} · Nominal: ${r.an}%</div></div><div style="font-size:10px;color:var(--gr);padding:7px;margin-top:7px">* Estimativa. Valores reais podem variar.</div>`;
+  el.innerHTML=`<div style="background:var(--b);color:white;border-radius:11px;padding:16px;text-align:center;margin-top:11px"><div style="font-size:11px;opacity:0.75;margin-bottom:4px">DAS estimado do mês</div><div style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:600">${fmt(r.das)}</div><div style="font-size:11px;opacity:0.8;margin-top:3px">Alíquota efetiva: ${r.ef.toFixed(2)}% · Faixa ${r.fi} · Nominal: ${r.an}%</div></div><div style="font-size:10px;color:var(--gr);padding:7px;margin-top:7px">* Estimativa. Valores podem variar.</div>`;
 }
 
-// ============================================================
-// CHECKLIST
-// ============================================================
+// ===== CHECKLIST =====
 function selCLTipo(t){
   curCL=t;
   const titles={abertura:'Checklist — Abertura',encerramento:'Checklist — Encerramento',alteracao:'Checklist — Alteração',mei:'Checklist — MEI'};
@@ -1117,15 +1154,13 @@ function printCL(){
   const w=window.open('','_blank');w.document.write(html);w.document.close();w.print();
 }
 
-// ============================================================
-// UTILS
-// ============================================================
+// ===== UTILS =====
 function showScreen(name,btn){
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
   document.getElementById('screen-'+name).classList.add('active');
   document.querySelectorAll('.nbtn').forEach(b=>b.classList.remove('active'));
   if(btn)btn.classList.add('active');
-  if(name==='config'){buildHonInputs();populateCfg();}
+  if(name==='config'){populateCfg();buildFaixasUI();}
   if(name==='checklist')renderCL();
   if(name==='simulador')updAnexoInfo();
   if(name==='historico')renderHistorico();
@@ -1139,11 +1174,11 @@ function showAlert(msg,type){const el=document.getElementById('alertBox');if(!el
 function setDStatus(cls,msg){const el=document.getElementById('dStatus');if(!el)return;el.className='dstatus '+cls;document.getElementById('dStatusTxt').textContent=msg;}
 function limpar(){
   ['cNome','cCNPJ','cRamo','cCidade','cResp','cTel','cEmail','propObs'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
-  const fs=document.getElementById('faixaSel');if(fs)fs.value='';
-  document.getElementById('editHonWrap').style.display='none';
+  faixaSelecionada=null;document.getElementById('honorarioSelecionado').style.display='none';
   Object.keys(extras).forEach(k=>extras[k]=false);
   ['Folha','Prolabore','Abertura','Encerramento','Alteracao'].forEach(t=>{const tog=document.getElementById('tog'+t);if(tog)tog.classList.remove('on');const sub=document.getElementById('sub'+t);if(sub)sub.style.display='none';});
   document.getElementById('totalVal').textContent='R$ —';document.getElementById('prevWrap').style.display='none';
+  document.querySelectorAll('#faixaOpcoes > div').forEach(b=>{b.style.borderColor='var(--lg)';b.style.background='var(--ow)';});
 }
 window.addEventListener('load',()=>{setTimeout(updAnexoInfo,400);});
 </script>
